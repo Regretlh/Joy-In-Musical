@@ -1,0 +1,81 @@
+.guide-container {
+  background-color: #edf7ff74;
+  height: 100vh;
+  font-family: "Microsoft YaHei", sans-serif;
+  display: flex;
+  flex-direction:column;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.guide-header {
+  width: 90%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  color: #08519c;
+  font-weight: bold;
+  font-size: 2rem;
+  margin-top: 30px;
+  position: relative;
+}
+
+.guide-divider {
+  position: absolute;
+  bottom: -8px;
+  right: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #08519c;
+}
+
+.guide-card-container {
+  width: 100%;
+  height: auto; /* 上方60px header + 分割线，下方也保留约60~80px对称 */
+  position:absolute;
+  top:80px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 6vh; /* 卡片之间间隔加大一点 */
+  box-sizing: border-box;
+  padding: 0 20px;
+  margin-top: 40px; /* 保证离分割线有视觉空间 */
+}
+
+
+.guide-card {
+  width: 500px;
+  height: calc((90vh - 3 * 1vh - 60px) / 4);
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;                                                                                               
+  align-items: flex-start;
+
+  padding: 20px;
+  font-size: 1rem;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+}
+
+.guide-card-container h2 {
+  color: #333;
+  margin-bottom: 10px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.guide-card ul li {
+  margin-bottom: 10px; /* 根据需要调整间距 */
+}
+
+.guide-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}

@@ -1,0 +1,16 @@
+.input-box {
+  width: 100%;
+  padding: 8px;
+  font-size: 13px;
+  font-family: "STZhongsong", "华文中宋", serif;
+  box-sizing: border-box;
+  margin-bottom: 8px;
+}
+
+.date-label {
+  font-size: 13px;
+  line-height: 1.5;
+  margin-right: 8px;
+  color: #666; /* 灰色文字 */
+  font-family: "STZhongsong", "华文中宋", serif;
+}

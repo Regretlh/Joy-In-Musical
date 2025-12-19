@@ -1,0 +1,161 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.wrapper {
+
+    display: flex;
+    justify-content: center; 
+    height: 100vh;          
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+    background-color: rgba(255, 255, 255, 0);
+    width: 800px;   
+}
+p{
+    margin: 9px;
+}
+.user-info {
+  background-color: rgb(255, 255, 255);
+  width: 740px;
+  border-radius: 15px;
+  padding: 30px;
+  display: flex;
+  flex-direction: row; 
+  align-items: center;
+  gap: 40px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1); 
+}
+.comment-card{
+    background-color: rgb(255, 255, 255);
+    width: 740px;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1); 
+}
+.user-comment{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px; 
+    overflow-y: auto;
+    border-radius: 15px;
+    padding: 10px;
+    
+}
+.comment-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+.user-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+}
+
+.set-up-head {
+  width: 100px;
+  height: 30px;
+  margin-top: 10px;
+  text-align: center;           
+  display: flex;                 
+  align-items: center;         
+  justify-content: center;     
+  cursor: pointer;               
+  font-size:12px;
+}
+
+.user-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+  height:140px;
+  padding: 7px;
+}
+
+.username {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color:black;
+}
+.email {
+  font-size: 14px;
+  color: gray;
+  margin-bottom: 5px;
+}
+.phonenumber{
+  font-size: 14px;
+  color: gray;
+  margin-bottom: 5px;
+}
+.id{
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 5px;
+}
+.date{
+    font-size: 14px;
+    color: gray;
+
+    margin-bottom: 5px;
+}
+.comment{
+    font-size: 14px;
+    color: gray;
+
+    margin-bottom: 5px;
+}
+
+.set-up-info {
+  width: 90px;
+  height: 40px;
+  margin-top: 10px;
+  text-align: center;             
+  display: flex;                
+  align-items: center;           
+  justify-content: center;       
+  cursor: pointer;              
+  font-size:14px;
+  background-color: #08519c;
+  color:#fff;
+  border-radius: 5px;
+  border-width: 0;
+}
+.out-button{
+  width: 90px;
+  height: 40px;
+  margin-top: 10px;
+  text-align: center;           
+  display: flex;               
+  align-items: center;          
+  justify-content: center;      
+  cursor: pointer;              
+  font-size:14px;
+  background-color: #08519c;
+  color:#fff;
+  border-radius: 5px;
+  border-width: 0;
+}
+.musical{
+  color:black;
+}

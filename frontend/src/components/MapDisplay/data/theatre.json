@@ -1,0 +1,2396 @@
+[
+    {
+        "pk": 1,
+        "city": 1,
+        "location": 13,
+        "name": "上海文化广场"
+    },
+    {
+        "pk": 2,
+        "city": 1,
+        "location": 7,
+        "name": "上海大剧院"
+    },
+    {
+        "pk": 3,
+        "city": 1,
+        "location": 36,
+        "name": "上海保利大剧院"
+    },
+    {
+        "pk": 4,
+        "city": 1,
+        "location": 17,
+        "name": "云峰剧院"
+    },
+    {
+        "pk": 5,
+        "city": 1,
+        "location": 5,
+        "name": "上海共舞台"
+    },
+    {
+        "pk": 6,
+        "city": 1,
+        "location": 38,
+        "name": "保利云间剧院"
+    },
+    {
+        "pk": 7,
+        "city": 1,
+        "location": 15,
+        "name": "FANCL艺术中心艺海剧院"
+    },
+    {
+        "pk": 8,
+        "city": 1,
+        "location": 2,
+        "name": "人民大舞台"
+    },
+    {
+        "pk": 9,
+        "city": 1,
+        "location": 8,
+        "name": "中国大戏院"
+    },
+    {
+        "pk": 10,
+        "city": 2,
+        "location": 76,
+        "name": "深圳保利剧院"
+    },
+    {
+        "pk": 11,
+        "city": 2,
+        "location": 78,
+        "name": "光明文化艺术中心 演艺中心"
+    },
+    {
+        "pk": 12,
+        "city": 2,
+        "location": 79,
+        "name": "深圳滨海艺术中心"
+    },
+    {
+        "pk": 13,
+        "city": 2,
+        "location": 80,
+        "name": "坪山大剧院"
+    },
+    {
+        "pk": 14,
+        "city": 2,
+        "location": 81,
+        "name": "龙岗文化中心大剧院"
+    },
+    {
+        "pk": 15,
+        "city": 3,
+        "location": 44,
+        "name": "世纪剧院"
+    },
+    {
+        "pk": 16,
+        "city": 3,
+        "location": 45,
+        "name": "天桥艺术中心"
+    },
+    {
+        "pk": 17,
+        "city": 3,
+        "location": 46,
+        "name": "北京保利剧院"
+    },
+    {
+        "pk": 18,
+        "city": 4,
+        "location": 137,
+        "name": "杭州大剧院(歌剧院)"
+    },
+    {
+        "pk": 19,
+        "city": 4,
+        "location": 138,
+        "name": "运河大剧院"
+    },
+    {
+        "pk": 20,
+        "city": 4,
+        "location": 139,
+        "name": "临平大剧院"
+    },
+    {
+        "pk": 21,
+        "city": 5,
+        "location": 206,
+        "name": "陕西大剧院"
+    },
+    {
+        "pk": 22,
+        "city": 5,
+        "location": 207,
+        "name": "西安浐灞保利大剧院"
+    },
+    {
+        "pk": 23,
+        "city": 5,
+        "location": 208,
+        "name": "西演SPACE·易俗大剧院"
+    },
+    {
+        "pk": 24,
+        "city": 6,
+        "location": 65,
+        "name": "广州大剧院"
+    },
+    {
+        "pk": 25,
+        "city": 7,
+        "location": 229,
+        "name": "梅溪湖国际文化艺术中心大剧院"
+    },
+    {
+        "pk": 26,
+        "city": 8,
+        "location": 174,
+        "name": "天津大剧院"
+    },
+    {
+        "pk": 27,
+        "city": 9,
+        "location": 121,
+        "name": "无锡大剧院"
+    },
+    {
+        "pk": 28,
+        "city": 10,
+        "location": 165,
+        "name": "成都城市音乐厅"
+    },
+    {
+        "pk": 29,
+        "city": 10,
+        "location": 163,
+        "name": "成都高新中演大剧院"
+    },
+    {
+        "pk": 30,
+        "city": 11,
+        "location": 224,
+        "name": "琴台大剧院"
+    },
+    {
+        "pk": 31,
+        "city": 12,
+        "location": 234,
+        "name": "合肥大剧院"
+    },
+    {
+        "pk": 32,
+        "city": 12,
+        "location": 235,
+        "name": "肥东大剧院"
+    },
+    {
+        "pk": 33,
+        "city": 13,
+        "location": 105,
+        "name": "南京保利大剧院"
+    },
+    {
+        "pk": 34,
+        "city": 14,
+        "location": 115,
+        "name": "苏州文化艺术中心"
+    },
+    {
+        "pk": 35,
+        "city": 15,
+        "location": 192,
+        "name": "山东省会大剧院"
+    },
+    {
+        "pk": 36,
+        "city": 16,
+        "location": 248,
+        "name": "重庆大剧院"
+    },
+    {
+        "pk": 37,
+        "city": 16,
+        "location": 249,
+        "name": "施光南大剧院"
+    },
+    {
+        "pk": 38,
+        "city": 17,
+        "location": 189,
+        "name": "青岛凤凰之声大剧院(西海岸新区)"
+    },
+    {
+        "pk": 39,
+        "city": 18,
+        "location": 251,
+        "name": "河南艺术中心"
+    },
+    {
+        "pk": 40,
+        "city": 19,
+        "location": 254,
+        "name": "盛京大剧院"
+    },
+    {
+        "pk": 41,
+        "city": 20,
+        "location": 217,
+        "name": "嘉庚剧院"
+    },
+    {
+        "pk": 42,
+        "city": 21,
+        "location": 261,
+        "name": "山西大剧院"
+    },
+    {
+        "pk": 43,
+        "city": 22,
+        "location": 264,
+        "name": "海口湾演艺中心"
+    },
+    {
+        "pk": 44,
+        "city": 23,
+        "location": 214,
+        "name": "福州海峡文化艺术中心-歌剧厅"
+    },
+    {
+        "pk": 45,
+        "city": 24,
+        "location": 86,
+        "name": "珠海大剧院"
+    },
+    {
+        "pk": 46,
+        "city": 24,
+        "location": 87,
+        "name": "珠海华发中演大剧院"
+    },
+    {
+        "pk": 47,
+        "city": 25,
+        "location": 242,
+        "name": "红谷滩大剧场"
+    },
+    {
+        "pk": 48,
+        "city": 26,
+        "location": 267,
+        "name": "广西文化艺术中心大剧院"
+    },
+    {
+        "pk": 49,
+        "city": 26,
+        "location": 268,
+        "name": "南宁剧场"
+    },
+    {
+        "pk": 50,
+        "city": 27,
+        "location": 274,
+        "name": "哈尔滨大剧院"
+    },
+    {
+        "pk": 51,
+        "city": 28,
+        "location": 281,
+        "name": "内蒙古乌兰恰特"
+    },
+    {
+        "pk": 52,
+        "city": 29,
+        "location": 275,
+        "name": "云南省大剧院"
+    },
+    {
+        "pk": 53,
+        "city": 30,
+        "location": 151,
+        "name": "宁波文化广场大剧院"
+    },
+    {
+        "pk": 54,
+        "city": 31,
+        "location": 120,
+        "name": "南通大剧院"
+    },
+    {
+        "pk": 55,
+        "city": 32,
+        "location": 154,
+        "name": "温州大剧院"
+    },
+    {
+        "pk": 56,
+        "city": 33,
+        "location": 88,
+        "name": "佛山琼花大剧院"
+    },
+    {
+        "pk": 57,
+        "city": 33,
+        "location": 89,
+        "name": "佛山大剧院"
+    },
+    {
+        "pk": 58,
+        "city": 14,
+        "location": 122,
+        "name": "昆山文化艺术中心"
+    },
+    {
+        "pk": 59,
+        "city": 35,
+        "location": 195,
+        "name": "济宁大剧院"
+    },
+    {
+        "pk": 60,
+        "city": 36,
+        "location": 240,
+        "name": "陶溪川大剧院"
+    },
+    {
+        "pk": 61,
+        "city": 37,
+        "location": 193,
+        "name": "临沂大剧院"
+    },
+    {
+        "pk": 62,
+        "city": 38,
+        "location": 194,
+        "name": "潍坊大剧院"
+    },
+    {
+        "pk": 63,
+        "city": 39,
+        "location": 123,
+        "name": "常熟大剧院"
+    },
+    {
+        "pk": 64,
+        "city": 40,
+        "location": 244,
+        "name": "宜春文化艺术中心大剧院"
+    },
+    {
+        "pk": 65,
+        "city": 41,
+        "location": 90,
+        "name": "东莞玉兰大剧院"
+    },
+    {
+        "pk": 66,
+        "city": 42,
+        "location": 239,
+        "name": "马鞍山大剧院"
+    },
+    {
+        "pk": 67,
+        "city": 20,
+        "location": 219,
+        "name": "闽南大戏院"
+    },
+    {
+        "pk": 68,
+        "city": 4,
+        "location": 141,
+        "name": "杭州金沙湖大剧院"
+    },
+    {
+        "pk": 69,
+        "city": 3,
+        "location": 51,
+        "name": "京演·民族文化宫大剧院"
+    },
+    {
+        "pk": 70,
+        "city": 1,
+        "location": 11,
+        "name": "兰心大戏院"
+    },
+    {
+        "pk": 71,
+        "city": 1,
+        "location": 16,
+        "name": "上音歌剧院"
+    },
+    {
+        "pk": 72,
+        "city": 23,
+        "location": 215,
+        "name": "福州大学城文化艺术中心"
+    },
+    {
+        "pk": 73,
+        "city": 14,
+        "location": 116,
+        "name": "苏州湾大剧院"
+    },
+    {
+        "pk": 74,
+        "city": 1,
+        "location": 25,
+        "name": "东方艺术中心"
+    },
+    {
+        "pk": 75,
+        "city": 44,
+        "location": 118,
+        "name": "宿豫大剧院"
+    },
+    {
+        "pk": 76,
+        "city": 45,
+        "location": 119,
+        "name": "淮安大剧院"
+    },
+    {
+        "pk": 77,
+        "city": 3,
+        "location": 50,
+        "name": "中央歌剧院剧场"
+    },
+    {
+        "pk": 78,
+        "city": 1,
+        "location": 3,
+        "name": "星空间1023号·涵金小剧场"
+    },
+    {
+        "pk": 79,
+        "city": 1,
+        "location": 10,
+        "name": "长江剧场"
+    },
+    {
+        "pk": 80,
+        "city": 1,
+        "location": 1,
+        "name": "星空间6号·一台好戏小剧场"
+    },
+    {
+        "pk": 81,
+        "city": 7,
+        "location": 230,
+        "name": "长沙·方寸剧场"
+    },
+    {
+        "pk": 82,
+        "city": 46,
+        "location": 159,
+        "name": "衢州保利大剧院"
+    },
+    {
+        "pk": 83,
+        "city": 6,
+        "location": 67,
+        "name": "广东省友谊剧院"
+    },
+    {
+        "pk": 84,
+        "city": 1,
+        "location": 1,
+        "name": "星空间1号·一台好戏小剧场"
+    },
+    {
+        "pk": 85,
+        "city": 6,
+        "location": 66,
+        "name": "阿波罗尼亚·广州馆"
+    },
+    {
+        "pk": 86,
+        "city": 10,
+        "location": 167,
+        "name": "西部文化产业中心·一台好戏小剧场"
+    },
+    {
+        "pk": 87,
+        "city": 3,
+        "location": 42,
+        "name": "A33剧场"
+    },
+    {
+        "pk": 88,
+        "city": 1,
+        "location": 3,
+        "name": "星空间1277号 果俗剧场"
+    },
+    {
+        "pk": 89,
+        "city": 1,
+        "location": 4,
+        "name": "星空间815号·缪时客小剧场"
+    },
+    {
+        "pk": 90,
+        "city": 1,
+        "location": 4,
+        "name": "星空间115号·缪时客小剧场"
+    },
+    {
+        "pk": 91,
+        "city": 1,
+        "location": 1,
+        "name": "星空间4号·缪时客小剧场"
+    },
+    {
+        "pk": 92,
+        "city": 1,
+        "location": 1,
+        "name": "星空间2号·好好有戏剧场"
+    },
+    {
+        "pk": 93,
+        "city": 1,
+        "location": 1,
+        "name": "星空间9号·鲸剧场"
+    },
+    {
+        "pk": 94,
+        "city": 10,
+        "location": 167,
+        "name": "西部文化产业中心·鲸剧场"
+    },
+    {
+        "pk": 95,
+        "city": 11,
+        "location": 226,
+        "name": "武汉剧院"
+    },
+    {
+        "pk": 96,
+        "city": 1,
+        "location": 4,
+        "name": "星空间77号·鲸剧场"
+    },
+    {
+        "pk": 97,
+        "city": 3,
+        "location": 43,
+        "name": "时间剧场TIME THEATRE"
+    },
+    {
+        "pk": 98,
+        "city": 1,
+        "location": 1,
+        "name": "星空间17号·NFP小剧场"
+    },
+    {
+        "pk": 99,
+        "city": 1,
+        "location": 26,
+        "name": "嘿！亚利桑那"
+    },
+    {
+        "pk": 100,
+        "city": 1,
+        "location": 21,
+        "name": "ARK LIVE HOUSE"
+    },
+    {
+        "pk": 101,
+        "city": 1,
+        "location": 3,
+        "name": "星空间622号·BDWAY小剧场"
+    },
+    {
+        "pk": 102,
+        "city": 10,
+        "location": 172,
+        "name": "off stage live"
+    },
+    {
+        "pk": 103,
+        "city": 1,
+        "location": 1,
+        "name": "星空间8号·一台好戏方寸剧场"
+    },
+    {
+        "pk": 104,
+        "city": 47,
+        "location": 187,
+        "name": "隐庐剧场"
+    },
+    {
+        "pk": 105,
+        "city": 2,
+        "location": 82,
+        "name": "万象天地剧场"
+    },
+    {
+        "pk": 106,
+        "city": 1,
+        "location": 20,
+        "name": "上海老卵俱乐部"
+    },
+    {
+        "pk": 107,
+        "city": 1,
+        "location": 31,
+        "name": "YOUNG剧场"
+    },
+    {
+        "pk": 108,
+        "city": 4,
+        "location": 145,
+        "name": "杭州西戏·XIXI LIVE"
+    },
+    {
+        "pk": 109,
+        "city": 48,
+        "location": 266,
+        "name": "海南东方大剧院"
+    },
+    {
+        "pk": 110,
+        "city": 49,
+        "location": 222,
+        "name": "泉州大剧院"
+    },
+    {
+        "pk": 111,
+        "city": 23,
+        "location": 223,
+        "name": "平潭国际演艺中心"
+    },
+    {
+        "pk": 112,
+        "city": 1,
+        "location": 30,
+        "name": "大宁剧院"
+    },
+    {
+        "pk": 113,
+        "city": 3,
+        "location": 52,
+        "name": "顺义大剧院"
+    },
+    {
+        "pk": 114,
+        "city": 30,
+        "location": 153,
+        "name": "慈溪大剧院"
+    },
+    {
+        "pk": 115,
+        "city": 1,
+        "location": 4,
+        "name": "星空间11号·MOriginal Box"
+    },
+    {
+        "pk": 116,
+        "city": 13,
+        "location": 108,
+        "name": "香水之谜剧场"
+    },
+    {
+        "pk": 117,
+        "city": 16,
+        "location": 250,
+        "name": "涪陵大剧院"
+    },
+    {
+        "pk": 118,
+        "city": 5,
+        "location": 209,
+        "name": "西安广电大剧院"
+    },
+    {
+        "pk": 119,
+        "city": 10,
+        "location": 168,
+        "name": "熊猫剧院"
+    },
+    {
+        "pk": 120,
+        "city": 13,
+        "location": 106,
+        "name": "南京市青少年宫 青春剧场"
+    },
+    {
+        "pk": 121,
+        "city": 5,
+        "location": 210,
+        "name": "西安人民剧院"
+    },
+    {
+        "pk": 122,
+        "city": 1,
+        "location": 9,
+        "name": "黄浦剧场"
+    },
+    {
+        "pk": 123,
+        "city": 43,
+        "location": 185,
+        "name": "关汉卿大剧院"
+    },
+    {
+        "pk": 124,
+        "city": 51,
+        "location": 186,
+        "name": "唐山大剧院"
+    },
+    {
+        "pk": 125,
+        "city": 52,
+        "location": 196,
+        "name": "烟台大剧院"
+    },
+    {
+        "pk": 126,
+        "city": 53,
+        "location": 124,
+        "name": "连云港大剧院"
+    },
+    {
+        "pk": 127,
+        "city": 54,
+        "location": 197,
+        "name": "菏泽大剧院"
+    },
+    {
+        "pk": 128,
+        "city": 31,
+        "location": 125,
+        "name": "海门大剧院"
+    },
+    {
+        "pk": 129,
+        "city": 14,
+        "location": 126,
+        "name": "张家港保利大剧院"
+    },
+    {
+        "pk": 130,
+        "city": 34,
+        "location": 127,
+        "name": "常州大剧院"
+    },
+    {
+        "pk": 131,
+        "city": 9,
+        "location": 128,
+        "name": "宜兴保利大剧院"
+    },
+    {
+        "pk": 132,
+        "city": 55,
+        "location": 129,
+        "name": "泰州大剧院"
+    },
+    {
+        "pk": 133,
+        "city": 31,
+        "location": 130,
+        "name": "启东保利大剧院"
+    },
+    {
+        "pk": 134,
+        "city": 56,
+        "location": 245,
+        "name": "赣州大剧院"
+    },
+    {
+        "pk": 135,
+        "city": 3,
+        "location": 53,
+        "name": "小柯剧场"
+    },
+    {
+        "pk": 136,
+        "city": 3,
+        "location": 54,
+        "name": "西区剧场"
+    },
+    {
+        "pk": 137,
+        "city": 10,
+        "location": 164,
+        "name": "四川大剧院"
+    },
+    {
+        "pk": 138,
+        "city": 3,
+        "location": 41,
+        "name": "二七剧场"
+    },
+    {
+        "pk": 139,
+        "city": 30,
+        "location": 152,
+        "name": "天然舞台"
+    },
+    {
+        "pk": 140,
+        "city": 8,
+        "location": 176,
+        "name": "天津光华剧院"
+    },
+    {
+        "pk": 141,
+        "city": 50,
+        "location": 131,
+        "name": "盐城市文化艺术中心大剧院"
+    },
+    {
+        "pk": 142,
+        "city": 31,
+        "location": 132,
+        "name": "南通更俗剧院"
+    },
+    {
+        "pk": 143,
+        "city": 57,
+        "location": 148,
+        "name": "绍兴大剧院"
+    },
+    {
+        "pk": 144,
+        "city": 30,
+        "location": 150,
+        "name": "宁波大剧院"
+    },
+    {
+        "pk": 145,
+        "city": 23,
+        "location": 216,
+        "name": "福建大剧院"
+    },
+    {
+        "pk": 146,
+        "city": 58,
+        "location": 198,
+        "name": "滨州大剧院"
+    },
+    {
+        "pk": 147,
+        "city": 59,
+        "location": 238,
+        "name": "阜阳大剧院"
+    },
+    {
+        "pk": 148,
+        "city": 1,
+        "location": 33,
+        "name": "浦东大戏院"
+    },
+    {
+        "pk": 149,
+        "city": 1,
+        "location": 6,
+        "name": "茉莉花剧场"
+    },
+    {
+        "pk": 150,
+        "city": 50,
+        "location": 136,
+        "name": "1956星剧场"
+    },
+    {
+        "pk": 151,
+        "city": 1,
+        "location": 29,
+        "name": "上剧场"
+    },
+    {
+        "pk": 152,
+        "city": 17,
+        "location": 190,
+        "name": "青岛大剧院"
+    },
+    {
+        "pk": 153,
+        "city": 1,
+        "location": 18,
+        "name": "上海话剧艺术中心"
+    },
+    {
+        "pk": 154,
+        "city": 60,
+        "location": 160,
+        "name": "丽水大剧院"
+    },
+    {
+        "pk": 155,
+        "city": 1,
+        "location": 34,
+        "name": "张江戏剧谷"
+    },
+    {
+        "pk": 156,
+        "city": 3,
+        "location": 55,
+        "name": "SECOND开心麻花沉浸式戏剧酒吧"
+    },
+    {
+        "pk": 157,
+        "city": 17,
+        "location": 191,
+        "name": "青岛城阳开心麻花大剧院"
+    },
+    {
+        "pk": 158,
+        "city": 25,
+        "location": 246,
+        "name": "昌南文化中心5号馆"
+    },
+    {
+        "pk": 159,
+        "city": 13,
+        "location": 109,
+        "name": "银兴菲林影城·1号厅"
+    },
+    {
+        "pk": 160,
+        "city": 2,
+        "location": 83,
+        "name": "福田文体中心·戏剧主题馆星空剧场"
+    },
+    {
+        "pk": 161,
+        "city": 4,
+        "location": 146,
+        "name": "杭州蜂巢剧场(杭杂小剧场)"
+    },
+    {
+        "pk": 162,
+        "city": 3,
+        "location": 56,
+        "name": "蜂巢剧场"
+    },
+    {
+        "pk": 163,
+        "city": 1,
+        "location": 3,
+        "name": "星空间19号"
+    },
+    {
+        "pk": 164,
+        "city": 3,
+        "location": 57,
+        "name": "猕猴桃剧场"
+    },
+    {
+        "pk": 165,
+        "city": 3,
+        "location": 58,
+        "name": "开心麻花A66剧场"
+    },
+    {
+        "pk": 166,
+        "city": 3,
+        "location": 59,
+        "name": "开心麻花磁剧场"
+    },
+    {
+        "pk": 167,
+        "city": 8,
+        "location": 177,
+        "name": "民园剧场"
+    },
+    {
+        "pk": 168,
+        "city": 6,
+        "location": 68,
+        "name": "广东艺术剧院"
+    },
+    {
+        "pk": 169,
+        "city": 61,
+        "location": 204,
+        "name": "泰山大剧院"
+    },
+    {
+        "pk": 170,
+        "city": 62,
+        "location": 279,
+        "name": "新疆艺术剧院木卡姆艺术团剧场"
+    },
+    {
+        "pk": 171,
+        "city": 1,
+        "location": 40,
+        "name": "临港演艺中心"
+    },
+    {
+        "pk": 172,
+        "city": 3,
+        "location": 60,
+        "name": "中央戏剧学院实验剧场"
+    },
+    {
+        "pk": 173,
+        "city": 7,
+        "location": 231,
+        "name": "阿波罗尼亚·长沙馆"
+    },
+    {
+        "pk": 174,
+        "city": 32,
+        "location": 156,
+        "name": "温州米葆演艺新空间"
+    },
+    {
+        "pk": 175,
+        "city": 13,
+        "location": 101,
+        "name": "江苏大剧院"
+    },
+    {
+        "pk": 176,
+        "city": 1,
+        "location": 3,
+        "name": "星空间407号·她剧场"
+    },
+    {
+        "pk": 177,
+        "city": 1,
+        "location": 1,
+        "name": "星空间101号·缪时客小剧场"
+    },
+    {
+        "pk": 178,
+        "city": 63,
+        "location": 158,
+        "name": "义乌文化广场剧院"
+    },
+    {
+        "pk": 179,
+        "city": 14,
+        "location": 117,
+        "name": "苏州保利大剧院"
+    },
+    {
+        "pk": 180,
+        "city": 1,
+        "location": 3,
+        "name": "星空间81号·白剧场"
+    },
+    {
+        "pk": 181,
+        "city": 18,
+        "location": 253,
+        "name": "郑州艺术宫"
+    },
+    {
+        "pk": 182,
+        "city": 10,
+        "location": 169,
+        "name": "开心麻花·环球汇剧场"
+    },
+    {
+        "pk": 183,
+        "city": 11,
+        "location": 225,
+        "name": "湖北剧院"
+    },
+    {
+        "pk": 184,
+        "city": 2,
+        "location": 84,
+        "name": "深圳开心麻花红山剧场"
+    },
+    {
+        "pk": 185,
+        "city": 1,
+        "location": 35,
+        "name": "开心麻花剧场-上海南翔印象城店"
+    },
+    {
+        "pk": 186,
+        "city": 4,
+        "location": 147,
+        "name": "杭州开心麻花剧场"
+    },
+    {
+        "pk": 187,
+        "city": 14,
+        "location": 110,
+        "name": "苏州聚橙尹山湖大剧院"
+    },
+    {
+        "pk": 188,
+        "city": 13,
+        "location": 111,
+        "name": "1912戏精小剧场"
+    },
+    {
+        "pk": 189,
+        "city": 13,
+        "location": 112,
+        "name": "花乐逗新街口店9馆"
+    },
+    {
+        "pk": 190,
+        "city": 1,
+        "location": 1,
+        "name": "星空间99号·Salute小剧场"
+    },
+    {
+        "pk": 191,
+        "city": 1,
+        "location": 4,
+        "name": "星空间66号·Salute小剧场"
+    },
+    {
+        "pk": 192,
+        "city": 13,
+        "location": 114,
+        "name": "浦口区融媒体中心剧场"
+    },
+    {
+        "pk": 193,
+        "city": 6,
+        "location": 69,
+        "name": "广州南方剧院"
+    },
+    {
+        "pk": 194,
+        "city": 6,
+        "location": 72,
+        "name": "正佳大剧院"
+    },
+    {
+        "pk": 195,
+        "city": 37,
+        "location": 199,
+        "name": "兰陵县大剧院"
+    },
+    {
+        "pk": 196,
+        "city": 64,
+        "location": 200,
+        "name": "日照文博中心南区大礼堂（原会展中心）"
+    },
+    {
+        "pk": 197,
+        "city": 1,
+        "location": 23,
+        "name": "上海犹太难民纪念馆摩西会堂"
+    },
+    {
+        "pk": 198,
+        "city": 65,
+        "location": 179,
+        "name": "丝绸之路国际艺术交流中心"
+    },
+    {
+        "pk": 199,
+        "city": 8,
+        "location": 175,
+        "name": "天津滨海演艺中心"
+    },
+    {
+        "pk": 200,
+        "city": 1,
+        "location": 4,
+        "name": "星空间15号·睿鱼剧场"
+    },
+    {
+        "pk": 201,
+        "city": 8,
+        "location": 178,
+        "name": "天津滨湖剧院"
+    },
+    {
+        "pk": 202,
+        "city": 2,
+        "location": 77,
+        "name": "深圳大剧院"
+    },
+    {
+        "pk": 203,
+        "city": 66,
+        "location": 135,
+        "name": "扬州运河大剧院"
+    },
+    {
+        "pk": 204,
+        "city": 10,
+        "location": 173,
+        "name": "追花城市音乐现场"
+    },
+    {
+        "pk": 205,
+        "city": 67,
+        "location": 201,
+        "name": "淄博大剧院"
+    },
+    {
+        "pk": 206,
+        "city": 1,
+        "location": 3,
+        "name": "星空间33号 鲸·剧场"
+    },
+    {
+        "pk": 207,
+        "city": 10,
+        "location": 170,
+        "name": "成都开心麻花9剧场"
+    },
+    {
+        "pk": 208,
+        "city": 13,
+        "location": 113,
+        "name": "南京星空剧场"
+    },
+    {
+        "pk": 209,
+        "city": 5,
+        "location": 211,
+        "name": "丝路欢乐世界·琴音剧场"
+    },
+    {
+        "pk": 210,
+        "city": 6,
+        "location": 73,
+        "name": "金鸣歌厅"
+    },
+    {
+        "pk": 211,
+        "city": 68,
+        "location": 258,
+        "name": "辽阳大剧院"
+    },
+    {
+        "pk": 212,
+        "city": 33,
+        "location": 93,
+        "name": "樵山文化中心剧院"
+    },
+    {
+        "pk": 213,
+        "city": 2,
+        "location": 94,
+        "name": "南山文体中心剧院"
+    },
+    {
+        "pk": 214,
+        "city": 69,
+        "location": 95,
+        "name": "江门演艺中心·侨都大剧院"
+    },
+    {
+        "pk": 215,
+        "city": 2,
+        "location": 96,
+        "name": "深圳市文化馆影剧场"
+    },
+    {
+        "pk": 216,
+        "city": 41,
+        "location": 97,
+        "name": "东莞市文化馆星剧场"
+    },
+    {
+        "pk": 217,
+        "city": 12,
+        "location": 233,
+        "name": "安徽大剧院"
+    },
+    {
+        "pk": 218,
+        "city": 6,
+        "location": 74,
+        "name": "广东省话剧院"
+    },
+    {
+        "pk": 219,
+        "city": 2,
+        "location": 75,
+        "name": "深圳戏院"
+    },
+    {
+        "pk": 220,
+        "city": 10,
+        "location": 171,
+        "name": "少城·一台好戏方寸剧场"
+    },
+    {
+        "pk": 221,
+        "city": 20,
+        "location": 218,
+        "name": "厦门艺术剧院"
+    },
+    {
+        "pk": 222,
+        "city": 1,
+        "location": 14,
+        "name": "白玉兰剧场"
+    },
+    {
+        "pk": 223,
+        "city": 19,
+        "location": 259,
+        "name": "辽宁大剧院"
+    },
+    {
+        "pk": 224,
+        "city": 70,
+        "location": 260,
+        "name": "鲅鱼圈大剧院"
+    },
+    {
+        "pk": 225,
+        "city": 2,
+        "location": 98,
+        "name": "龙华文化艺术中心影剧院"
+    },
+    {
+        "pk": 226,
+        "city": 6,
+        "location": 99,
+        "name": "广东歌舞剧院小剧场"
+    },
+    {
+        "pk": 227,
+        "city": 3,
+        "location": 49,
+        "name": "77文创园剧场-77剧场"
+    },
+    {
+        "pk": 228,
+        "city": 13,
+        "location": 102,
+        "name": "江苏荔枝大剧院"
+    },
+    {
+        "pk": 229,
+        "city": 32,
+        "location": 155,
+        "name": "温州高新文化广场 大剧院"
+    },
+    {
+        "pk": 230,
+        "city": 1,
+        "location": 24,
+        "name": "北外滩TPark艺术中心"
+    },
+    {
+        "pk": 231,
+        "city": 71,
+        "location": 205,
+        "name": "聊城水城明珠大剧院"
+    },
+    {
+        "pk": 232,
+        "city": 25,
+        "location": 241,
+        "name": "江西艺术中心大剧院"
+    },
+    {
+        "pk": 233,
+        "city": 72,
+        "location": 91,
+        "name": "惠州文化艺术中心"
+    },
+    {
+        "pk": 234,
+        "city": 2,
+        "location": 92,
+        "name": "中国华润大厦艺术中心"
+    },
+    {
+        "pk": 235,
+        "city": 67,
+        "location": 202,
+        "name": "淄博剧院"
+    },
+    {
+        "pk": 236,
+        "city": 73,
+        "location": 280,
+        "name": "鄂尔多斯大剧院"
+    },
+    {
+        "pk": 237,
+        "city": 1,
+        "location": 37,
+        "name": "上海城市剧院"
+    },
+    {
+        "pk": 238,
+        "city": 4,
+        "location": 142,
+        "name": "杭州东坡大剧院"
+    },
+    {
+        "pk": 239,
+        "city": 74,
+        "location": 256,
+        "name": "大连开发区大剧院"
+    },
+    {
+        "pk": 240,
+        "city": 2,
+        "location": 100,
+        "name": "华夏艺术中心"
+    },
+    {
+        "pk": 241,
+        "city": 75,
+        "location": 277,
+        "name": "普洱大剧院"
+    },
+    {
+        "pk": 242,
+        "city": 11,
+        "location": 228,
+        "name": "武演新空间（梦时代馆）"
+    },
+    {
+        "pk": 243,
+        "city": 4,
+        "location": 143,
+        "name": "浙话艺术剧院"
+    },
+    {
+        "pk": 244,
+        "city": 67,
+        "location": 203,
+        "name": "聊斋园•聊斋大舞台 演艺广场"
+    },
+    {
+        "pk": 245,
+        "city": 3,
+        "location": 61,
+        "name": "北京9剧场"
+    },
+    {
+        "pk": 246,
+        "city": 74,
+        "location": 255,
+        "name": "大连大剧院"
+    },
+    {
+        "pk": 247,
+        "city": 20,
+        "location": 220,
+        "name": "厦门闽南戏曲艺术中心"
+    },
+    {
+        "pk": 248,
+        "city": 20,
+        "location": 221,
+        "name": "厦门小白鹭艺术中心金荣剧场"
+    },
+    {
+        "pk": 249,
+        "city": 29,
+        "location": 276,
+        "name": "昆明剧院"
+    },
+    {
+        "pk": 250,
+        "city": 4,
+        "location": 144,
+        "name": "浙江音乐学院大剧院"
+    },
+    {
+        "pk": 251,
+        "city": 1,
+        "location": 4,
+        "name": "时光剧场"
+    },
+    {
+        "pk": 252,
+        "city": 76,
+        "location": 180,
+        "name": "石家庄大剧院"
+    },
+    {
+        "pk": 253,
+        "city": 77,
+        "location": 263,
+        "name": "晋城大剧院"
+    },
+    {
+        "pk": 254,
+        "city": 78,
+        "location": 161,
+        "name": "舟山普陀大剧院"
+    },
+    {
+        "pk": 255,
+        "city": 79,
+        "location": 213,
+        "name": "安康汉江大剧院"
+    },
+    {
+        "pk": 256,
+        "city": 1,
+        "location": 19,
+        "name": "上海戏剧学院-端钧剧场"
+    },
+    {
+        "pk": 257,
+        "city": 1,
+        "location": 28,
+        "name": "虹桥艺术中心"
+    },
+    {
+        "pk": 258,
+        "city": 80,
+        "location": 270,
+        "name": "柳州文化艺术中心"
+    },
+    {
+        "pk": 259,
+        "city": 76,
+        "location": 181,
+        "name": "河北省艺术中心"
+    },
+    {
+        "pk": 260,
+        "city": 1,
+        "location": 1,
+        "name": "星空间28号·好好有戏小剧场"
+    },
+    {
+        "pk": 261,
+        "city": 76,
+        "location": 183,
+        "name": "石家庄人民会堂"
+    },
+    {
+        "pk": 262,
+        "city": 81,
+        "location": 184,
+        "name": "邯郸大剧院"
+    },
+    {
+        "pk": 263,
+        "city": 82,
+        "location": 247,
+        "name": "东乡大剧院"
+    },
+    {
+        "pk": 264,
+        "city": 1,
+        "location": 3,
+        "name": "星空间12号·耶比剧场"
+    },
+    {
+        "pk": 265,
+        "city": 83,
+        "location": 162,
+        "name": "嘉兴大剧院"
+    },
+    {
+        "pk": 266,
+        "city": 1,
+        "location": 27,
+        "name": "长宁来福士The Bell 钟楼演艺新空间"
+    },
+    {
+        "pk": 267,
+        "city": 14,
+        "location": 133,
+        "name": "太仓大剧院"
+    },
+    {
+        "pk": 268,
+        "city": 34,
+        "location": 134,
+        "name": "凤凰谷大剧院"
+    },
+    {
+        "pk": 269,
+        "city": 12,
+        "location": 236,
+        "name": "包河凤凰剧院"
+    },
+    {
+        "pk": 270,
+        "city": 84,
+        "location": 284,
+        "name": "北京路大剧院"
+    },
+    {
+        "pk": 271,
+        "city": 26,
+        "location": 269,
+        "name": "三街两巷人民剧院"
+    },
+    {
+        "pk": 272,
+        "city": 1,
+        "location": 1,
+        "name": "亚洲大厦·星空间黑匣子"
+    },
+    {
+        "pk": 273,
+        "city": 4,
+        "location": 140,
+        "name": "杭州剧院"
+    },
+    {
+        "pk": 274,
+        "city": 3,
+        "location": 62,
+        "name": "朝阳剧场"
+    },
+    {
+        "pk": 275,
+        "city": 10,
+        "location": 166,
+        "name": "四川歌舞大剧院"
+    },
+    {
+        "pk": 276,
+        "city": 1,
+        "location": 32,
+        "name": "开心麻花U剧场"
+    },
+    {
+        "pk": 277,
+        "city": 3,
+        "location": 63,
+        "name": "全国地方戏演出中心"
+    },
+    {
+        "pk": 278,
+        "city": 6,
+        "location": 70,
+        "name": "广东粤剧艺术中心"
+    },
+    {
+        "pk": 279,
+        "city": 1,
+        "location": 39,
+        "name": "滴水湖剧院"
+    },
+    {
+        "pk": 280,
+        "city": 1,
+        "location": 1,
+        "name": "星空间3号·MOriginal Box"
+    },
+    {
+        "pk": 281,
+        "city": 24,
+        "location": 71,
+        "name": "珠海金湾艺术中心·大剧院(A馆)"
+    },
+    {
+        "pk": 282,
+        "city": 11,
+        "location": 227,
+        "name": "武汉歌舞剧院"
+    },
+    {
+        "pk": 283,
+        "city": 1,
+        "location": 3,
+        "name": "星空间111号·墨剧场"
+    },
+    {
+        "pk": 284,
+        "city": 18,
+        "location": 252,
+        "name": "郑州大剧院"
+    },
+    {
+        "pk": 285,
+        "city": 21,
+        "location": 262,
+        "name": "太原青年宫演艺中心"
+    },
+    {
+        "pk": 286,
+        "city": 13,
+        "location": 103,
+        "name": "布洛幕小剧场"
+    },
+    {
+        "pk": 287,
+        "city": 1,
+        "location": 1,
+        "name": "星空间138号小宇宙剧场"
+    },
+    {
+        "pk": 288,
+        "city": 1,
+        "location": 12,
+        "name": "美琪大戏院"
+    },
+    {
+        "pk": 289,
+        "city": 13,
+        "location": 104,
+        "name": "江苏紫金大剧院"
+    },
+    {
+        "pk": 290,
+        "city": 62,
+        "location": 278,
+        "name": "乌鲁木齐文化中心大剧院"
+    },
+    {
+        "pk": 291,
+        "city": 57,
+        "location": 149,
+        "name": "西施大剧院"
+    },
+    {
+        "pk": 292,
+        "city": 3,
+        "location": 47,
+        "name": "三里屯·爱乐汇艺术空间-时空剧场"
+    },
+    {
+        "pk": 293,
+        "city": 85,
+        "location": 282,
+        "name": "宁夏人民剧院"
+    },
+    {
+        "pk": 294,
+        "city": 76,
+        "location": 182,
+        "name": "河北省艺术中心造艺空间小剧场"
+    },
+    {
+        "pk": 295,
+        "city": 1,
+        "location": 32,
+        "name": "五角场合生汇B2城市集市·L空间"
+    },
+    {
+        "pk": 296,
+        "city": 22,
+        "location": 265,
+        "name": "海南国际会展中心东方环球大剧院"
+    },
+    {
+        "pk": 297,
+        "city": 86,
+        "location": 271,
+        "name": "甘肃大剧院"
+    },
+    {
+        "pk": 298,
+        "city": 3,
+        "location": 64,
+        "name": "天桥剧场"
+    },
+    {
+        "pk": 299,
+        "city": 85,
+        "location": 283,
+        "name": "银川剧院"
+    },
+    {
+        "pk": 300,
+        "city": 1,
+        "location": 3,
+        "name": "星空间74号·缪时客小剧场"
+    },
+    {
+        "pk": 301,
+        "city": 74,
+        "location": 257,
+        "name": "大连人民文化俱乐部-大剧场"
+    },
+    {
+        "pk": 302,
+        "city": 2,
+        "location": 85,
+        "name": "深圳知汇剧场"
+    },
+    {
+        "pk": 303,
+        "city": 47,
+        "location": 188,
+        "name": "马场"
+    },
+    {
+        "pk": 304,
+        "city": 5,
+        "location": 212,
+        "name": "开元大剧院"
+    },
+    {
+        "pk": 305,
+        "city": 32,
+        "location": 157,
+        "name": "温州又戏又乐戏剧工厂"
+    },
+    {
+        "pk": 306,
+        "city": 3,
+        "location": 48,
+        "name": "北京喜剧院"
+    },
+    {
+        "pk": 307,
+        "city": 1,
+        "location": 3,
+        "name": "星空间·星空穹顶剧场"
+    },
+    {
+        "pk": 308,
+        "city": 87,
+        "location": 272,
+        "name": "敦煌大剧院"
+    },
+    {
+        "pk": 309,
+        "city": 86,
+        "location": 273,
+        "name": "兰州音乐厅"
+    },
+    {
+        "pk": 310,
+        "city": 12,
+        "location": 237,
+        "name": "合肥开心麻花 花花世界剧场(车桥新界店)"
+    },
+    {
+        "pk": 311,
+        "city": 13,
+        "location": 107,
+        "name": "优剧场 YO!THEATER"
+    },
+    {
+        "pk": 312,
+        "city": 88,
+        "location": 232,
+        "name": "永州国际文化艺术中心"
+    },
+    {
+        "pk": 313,
+        "city": 1,
+        "location": 22,
+        "name": "北外滩友邦大剧院"
+    },
+    {
+        "pk": 314,
+        "city": 1,
+        "location": 1,
+        "name": "星空间18号·谜剧场"
+    },
+    {
+        "pk": 315,
+        "city": 25,
+        "location": 243,
+        "name": "Lilime泠空间剧场"
+    },
+    {
+        "pk": 316,
+        "city": 89,
+        "location": 285,
+        "name": "长春国际会议中心"
+    },
+    {
+        "pk": 317,
+        "city": 1,
+        "location": 3,
+        "name": "星空间8808号·涵金剧场"
+    },
+    {
+        "pk": 318,
+        "city": 90,
+        "location": 286,
+        "name": "聂耳大剧院"
+    },
+    {
+        "pk": 319,
+        "city": 1,
+        "location": 3,
+        "name": "星空间5088号·还差九十九年百年老剧场"
+    },
+    {
+        "pk": 320,
+        "city": 1,
+        "location": 1,
+        "name": "星空间8008号星球剧场"
+    },
+    {
+        "pk": 321,
+        "city": 1,
+        "location": 4,
+        "name": "星图剧场"
+    },
+    {
+        "pk": 322,
+        "city": 11,
+        "location": 287,
+        "name": "武汉人艺中南剧场"
+    },
+    {
+        "pk": 323,
+        "city": 10,
+        "location": 288,
+        "name": "开心麻花·钻石酒馆"
+    },
+    {
+        "pk": 324,
+        "city": 3,
+        "location": 289,
+        "name": "蓬蒿剧场"
+    },
+    {
+        "pk": 325,
+        "city": 13,
+        "location": 103,
+        "name": "剧魅空间命运之上剧场"
+    },
+    {
+        "pk": 326,
+        "city": 4,
+        "location": 290,
+        "name": "杭州演艺·红星剧院"
+    },
+    {
+        "pk": 327,
+        "city": 32,
+        "location": 291,
+        "name": "乐清大剧院"
+    },
+    {
+        "pk": 328,
+        "city": 91,
+        "location": 292,
+        "name": "大同平城剧院"
+    },
+    {
+        "pk": 329,
+        "city": 3,
+        "location": 293,
+        "name": "通州区电影院"
+    },
+    {
+        "pk": 330,
+        "city": 3,
+        "location": 294,
+        "name": "北京艺术中心"
+    },
+    {
+        "pk": 331,
+        "city": 7,
+        "location": 295,
+        "name": "湖南大剧院"
+    },
+    {
+        "pk": 332,
+        "city": 3,
+        "location": 296,
+        "name": "北京展览馆剧场"
+    },
+    {
+        "pk": 333,
+        "city": 3,
+        "location": 297,
+        "name": "鼓楼西剧场"
+    },
+    {
+        "pk": 334,
+        "city": 1,
+        "location": 1,
+        "name": "星空间20号·MOriginal Box"
+    },
+    {
+        "pk": 335,
+        "city": 13,
+        "location": 298,
+        "name": "开心麻花老门东沉浸剧场"
+    },
+    {
+        "pk": 336,
+        "city": 10,
+        "location": 172,
+        "name": "东区超级音乐现场"
+    },
+    {
+        "pk": 337,
+        "city": 34,
+        "location": 299,
+        "name": "常州工人文化宫剧场"
+    },
+    {
+        "pk": 338,
+        "city": 1,
+        "location": 4,
+        "name": "Fun剧场"
+    },
+    {
+        "pk": 339,
+        "city": 22,
+        "location": 300,
+        "name": "海南省歌舞剧院"
+    },
+    {
+        "pk": 340,
+        "city": 3,
+        "location": 301,
+        "name": "大兴剧院"
+    },
+    {
+        "pk": 341,
+        "city": 1,
+        "location": 1,
+        "name": "星空间19号·剧魅剧场"
+    },
+    {
+        "pk": 342,
+        "city": 6,
+        "location": 66,
+        "name": "桑塔露琪亚·广州馆"
+    },
+    {
+        "pk": 343,
+        "city": 92,
+        "location": 302,
+        "name": "榆林大剧院"
+    },
+    {
+        "pk": 344,
+        "city": 25,
+        "location": 303,
+        "name": "南昌保利大剧院"
+    },
+    {
+        "pk": 345,
+        "city": 6,
+        "location": 66,
+        "name": "好好有戏小剧场"
+    },
+    {
+        "pk": 346,
+        "city": 3,
+        "location": 304,
+        "name": "海淀剧院"
+    },
+    {
+        "pk": 347,
+        "city": 4,
+        "location": 305,
+        "name": "茶无此人 · 一台好戏小剧场"
+    },
+    {
+        "pk": 348,
+        "city": 27,
+        "location": 306,
+        "name": "哈尔滨青年宫剧场"
+    },
+    {
+        "pk": 349,
+        "city": 93,
+        "location": 307,
+        "name": "江油大剧院"
+    },
+    {
+        "pk": 350,
+        "city": 94,
+        "location": 308,
+        "name": "仙居永安剧院"
+    },
+    {
+        "pk": 351,
+        "city": 95,
+        "location": 309,
+        "name": "忻州大剧院"
+    },
+    {
+        "pk": 352,
+        "city": 96,
+        "location": 310,
+        "name": "徽州大剧院"
+    },
+    {
+        "pk": 353,
+        "city": 10,
+        "location": 288,
+        "name": "兜兜米新空间"
+    },
+    {
+        "pk": 354,
+        "city": 14,
+        "location": 311,
+        "name": "南部市民中心5楼剧院"
+    },
+    {
+        "pk": 355,
+        "city": 11,
+        "location": 312,
+        "name": "然也环境剧场"
+    },
+    {
+        "pk": 356,
+        "city": 6,
+        "location": 313,
+        "name": "市桥文化中心"
+    },
+    {
+        "pk": 357,
+        "city": 97,
+        "location": 314,
+        "name": "金鹰大剧院"
+    },
+    {
+        "pk": 358,
+        "city": 33,
+        "location": 315,
+        "name": "佛山南海影剧院"
+    },
+    {
+        "pk": 359,
+        "city": 97,
+        "location": 316,
+        "name": "百乐门"
+    },
+    {
+        "pk": 360,
+        "city": 10,
+        "location": 317,
+        "name": "锦城熙剧场"
+    },
+    {
+        "pk": 361,
+        "city": 3,
+        "location": 318,
+        "name": "红剧场"
+    },
+    {
+        "pk": 362,
+        "city": 98,
+        "location": 319,
+        "name": "福安大剧院"
+    },
+    {
+        "pk": 363,
+        "city": 1,
+        "location": 3,
+        "name": "星空间819号·一碗面剧场"
+    },
+    {
+        "pk": 364,
+        "city": 2,
+        "location": 320,
+        "name": "深圳南山文化馆剧院"
+    },
+    {
+        "pk": 365,
+        "city": 98,
+        "location": 321,
+        "name": "福鼎大剧院"
+    },
+    {
+        "pk": 366,
+        "city": 8,
+        "location": 322,
+        "name": "天津海河剧院"
+    },
+    {
+        "pk": 367,
+        "city": 3,
+        "location": 323,
+        "name": "湖广会馆"
+    },
+    {
+        "pk": 368,
+        "city": 94,
+        "location": 324,
+        "name": "温岭大剧院"
+    },
+    {
+        "pk": 369,
+        "city": 20,
+        "location": 325,
+        "name": "厦门人艺剧场"
+    },
+    {
+        "pk": 370,
+        "city": 99,
+        "location": 326,
+        "name": "德阳市演艺中心"
+    },
+    {
+        "pk": 371,
+        "city": 30,
+        "location": 327,
+        "name": "余姚大剧院"
+    },
+    {
+        "pk": 372,
+        "city": 6,
+        "location": 328,
+        "name": "广州蓓蕾剧院"
+    },
+    {
+        "pk": 373,
+        "city": 3,
+        "location": 329,
+        "name": "国话先锋智慧剧场"
+    },
+    {
+        "pk": 374,
+        "city": 12,
+        "location": 330,
+        "name": "严凤英剧场(HM.1953演艺新空间)"
+    },
+    {
+        "pk": 375,
+        "city": 8,
+        "location": 331,
+        "name": "中华剧院"
+    },
+    {
+        "pk": 376,
+        "city": 100,
+        "location": 332,
+        "name": "遵义市大剧院"
+    },
+    {
+        "pk": 377,
+        "city": 14,
+        "location": 333,
+        "name": "苏州狮山大剧院"
+    },
+    {
+        "pk": 378,
+        "city": 6,
+        "location": 334,
+        "name": "广州塔剧场"
+    },
+    {
+        "pk": 379,
+        "city": 20,
+        "location": 335,
+        "name": "厦门开心麻花人民剧场"
+    },
+    {
+        "pk": 380,
+        "city": 1,
+        "location": 336,
+        "name": "黄浦文化中心-大上海剧场"
+    },
+    {
+        "pk": 381,
+        "city": 14,
+        "location": 337,
+        "name": "苏州开明大戏院"
+    },
+    {
+        "pk": 382,
+        "city": 6,
+        "location": 338,
+        "name": "广州中山纪念堂"
+    },
+    {
+        "pk": 383,
+        "city": 4,
+        "location": 305,
+        "name": "浙影时代·M511未来影城"
+    },
+    {
+        "pk": 384,
+        "city": 11,
+        "location": 339,
+        "name": "无界.然也剧场"
+    },
+    {
+        "pk": 385,
+        "city": 1,
+        "location": 340,
+        "name": "交通银行前滩31演艺中心"
+    },
+    {
+        "pk": 386,
+        "city": 14,
+        "location": 341,
+        "name": "开心麻花运河剧场"
+    },
+    {
+        "pk": 387,
+        "city": 4,
+        "location": 342,
+        "name": "浙江胜利剧院"
+    },
+    {
+        "pk": 388,
+        "city": 101,
+        "location": 343,
+        "name": "中山市文化艺术中心"
+    },
+    {
+        "pk": 389,
+        "city": 1,
+        "location": 4,
+        "name": "星空间10号·MOriginal Box"
+    },
+    {
+        "pk": 390,
+        "city": 1,
+        "location": 1,
+        "name": "星空间168号·谜剧场"
+    },
+    {
+        "pk": 391,
+        "city": 5,
+        "location": 344,
+        "name": "长安乐·一带一路文化艺术中心"
+    },
+    {
+        "pk": 392,
+        "city": 102,
+        "location": 345,
+        "name": "黄冈黄梅戏大剧院"
+    },
+    {
+        "pk": 393,
+        "city": 10,
+        "location": 346,
+        "name": "四川省文化艺术中心"
+    },
+    {
+        "pk": 394,
+        "city": 1,
+        "location": 4,
+        "name": "珍珑剧场"
+    },
+    {
+        "pk": 395,
+        "city": 26,
+        "location": 347,
+        "name": "文門劇陣"
+    },
+    {
+        "pk": 396,
+        "city": 63,
+        "location": 348,
+        "name": "中国婺剧院"
+    },
+    {
+        "pk": 397,
+        "city": 1,
+        "location": 349,
+        "name": "上海西岸大剧院"
+    },
+    {
+        "pk": 398,
+        "city": 3,
+        "location": 58,
+        "name": "开心麻花·海上倒计时·沉浸戏剧杀(望京·花花世界店)"
+    },
+    {
+        "pk": 399,
+        "city": 1,
+        "location": 1,
+        "name": "星空间1794号·临窗小剧场"
+    }
+]

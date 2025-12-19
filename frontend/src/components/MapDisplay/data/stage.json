@@ -1,0 +1,2546 @@
+[
+    {
+        "pk": 1,
+        "theatre": 1,
+        "name": "主剧场",
+        "seats": 1949
+    },
+    {
+        "pk": 2,
+        "theatre": 17,
+        "name": null,
+        "seats": 1500
+    },
+    {
+        "pk": 3,
+        "theatre": 34,
+        "name": "大剧院",
+        "seats": 1264
+    },
+    {
+        "pk": 4,
+        "theatre": 65,
+        "name": null,
+        "seats": 1505
+    },
+    {
+        "pk": 5,
+        "theatre": 10,
+        "name": null,
+        "seats": 1551
+    },
+    {
+        "pk": 6,
+        "theatre": 52,
+        "name": "大剧场",
+        "seats": 1475
+    },
+    {
+        "pk": 7,
+        "theatre": 60,
+        "name": null,
+        "seats": 1200
+    },
+    {
+        "pk": 8,
+        "theatre": 25,
+        "name": null,
+        "seats": 1800
+    },
+    {
+        "pk": 9,
+        "theatre": 30,
+        "name": null,
+        "seats": 1802
+    },
+    {
+        "pk": 10,
+        "theatre": 41,
+        "name": null,
+        "seats": 1447
+    },
+    {
+        "pk": 11,
+        "theatre": 29,
+        "name": "大剧场",
+        "seats": 1200
+    },
+    {
+        "pk": 12,
+        "theatre": 35,
+        "name": "歌剧厅",
+        "seats": 1775
+    },
+    {
+        "pk": 13,
+        "theatre": 40,
+        "name": "歌剧厅",
+        "seats": 1800
+    },
+    {
+        "pk": 14,
+        "theatre": 22,
+        "name": null,
+        "seats": 1492
+    },
+    {
+        "pk": 15,
+        "theatre": 33,
+        "name": "大剧场",
+        "seats": 1917
+    },
+    {
+        "pk": 16,
+        "theatre": 19,
+        "name": "歌剧厅",
+        "seats": 1200
+    },
+    {
+        "pk": 17,
+        "theatre": 45,
+        "name": "歌剧厅",
+        "seats": 1550
+    },
+    {
+        "pk": 18,
+        "theatre": 3,
+        "name": "大剧场",
+        "seats": 1600
+    },
+    {
+        "pk": 19,
+        "theatre": 56,
+        "name": null,
+        "seats": 1303
+    },
+    {
+        "pk": 20,
+        "theatre": 27,
+        "name": "歌剧厅",
+        "seats": 1618
+    },
+    {
+        "pk": 21,
+        "theatre": 2,
+        "name": "大剧场",
+        "seats": 1631
+    },
+    {
+        "pk": 22,
+        "theatre": 12,
+        "name": "歌剧厅",
+        "seats": 1500
+    },
+    {
+        "pk": 23,
+        "theatre": 24,
+        "name": "歌剧厅",
+        "seats": 1687
+    },
+    {
+        "pk": 24,
+        "theatre": 67,
+        "name": "大剧场",
+        "seats": 1407
+    },
+    {
+        "pk": 25,
+        "theatre": 68,
+        "name": null,
+        "seats": 1500
+    },
+    {
+        "pk": 26,
+        "theatre": 16,
+        "name": "大剧场",
+        "seats": 1600
+    },
+    {
+        "pk": 27,
+        "theatre": 43,
+        "name": null,
+        "seats": 1397
+    },
+    {
+        "pk": 28,
+        "theatre": 48,
+        "name": null,
+        "seats": 1800
+    },
+    {
+        "pk": 29,
+        "theatre": 36,
+        "name": "大剧场",
+        "seats": 1826
+    },
+    {
+        "pk": 30,
+        "theatre": 69,
+        "name": null,
+        "seats": 833
+    },
+    {
+        "pk": 31,
+        "theatre": 8,
+        "name": null,
+        "seats": 1006
+    },
+    {
+        "pk": 32,
+        "theatre": 4,
+        "name": null,
+        "seats": 1507
+    },
+    {
+        "pk": 33,
+        "theatre": 16,
+        "name": "中剧场",
+        "seats": 969
+    },
+    {
+        "pk": 34,
+        "theatre": 9,
+        "name": null,
+        "seats": 878
+    },
+    {
+        "pk": 35,
+        "theatre": 18,
+        "name": null,
+        "seats": 1600
+    },
+    {
+        "pk": 36,
+        "theatre": 70,
+        "name": null,
+        "seats": 702
+    },
+    {
+        "pk": 37,
+        "theatre": 71,
+        "name": "歌剧厅",
+        "seats": 1200
+    },
+    {
+        "pk": 38,
+        "theatre": 72,
+        "name": null,
+        "seats": 1153
+    },
+    {
+        "pk": 39,
+        "theatre": 5,
+        "name": null,
+        "seats": 797
+    },
+    {
+        "pk": 40,
+        "theatre": 73,
+        "name": "歌剧厅",
+        "seats": 1600
+    },
+    {
+        "pk": 41,
+        "theatre": 39,
+        "name": null,
+        "seats": 1800
+    },
+    {
+        "pk": 42,
+        "theatre": 74,
+        "name": "歌剧厅",
+        "seats": 1015
+    },
+    {
+        "pk": 43,
+        "theatre": 32,
+        "name": null,
+        "seats": 1028
+    },
+    {
+        "pk": 44,
+        "theatre": 13,
+        "name": "大剧场",
+        "seats": 1200
+    },
+    {
+        "pk": 45,
+        "theatre": 55,
+        "name": "歌剧厅",
+        "seats": 1525
+    },
+    {
+        "pk": 46,
+        "theatre": 20,
+        "name": "大剧场",
+        "seats": 1200
+    },
+    {
+        "pk": 47,
+        "theatre": 75,
+        "name": null,
+        "seats": 1368
+    },
+    {
+        "pk": 48,
+        "theatre": 76,
+        "name": null,
+        "seats": 1226
+    },
+    {
+        "pk": 49,
+        "theatre": 77,
+        "name": null,
+        "seats": 1056
+    },
+    {
+        "pk": 50,
+        "theatre": 78,
+        "name": null,
+        "seats": 160
+    },
+    {
+        "pk": 51,
+        "theatre": 15,
+        "name": null,
+        "seats": 1713
+    },
+    {
+        "pk": 52,
+        "theatre": 79,
+        "name": "黑匣子",
+        "seats": 138
+    },
+    {
+        "pk": 53,
+        "theatre": 80,
+        "name": null,
+        "seats": 139
+    },
+    {
+        "pk": 54,
+        "theatre": 81,
+        "name": null,
+        "seats": 576
+    },
+    {
+        "pk": 55,
+        "theatre": 63,
+        "name": null,
+        "seats": 1160
+    },
+    {
+        "pk": 56,
+        "theatre": 82,
+        "name": "大剧场",
+        "seats": 1500
+    },
+    {
+        "pk": 57,
+        "theatre": 83,
+        "name": null,
+        "seats": 1524
+    },
+    {
+        "pk": 58,
+        "theatre": 84,
+        "name": null,
+        "seats": 114
+    },
+    {
+        "pk": 59,
+        "theatre": 85,
+        "name": null,
+        "seats": 146
+    },
+    {
+        "pk": 60,
+        "theatre": 86,
+        "name": null,
+        "seats": 140
+    },
+    {
+        "pk": 61,
+        "theatre": 87,
+        "name": null,
+        "seats": 330
+    },
+    {
+        "pk": 62,
+        "theatre": 88,
+        "name": null,
+        "seats": 138
+    },
+    {
+        "pk": 63,
+        "theatre": 89,
+        "name": null,
+        "seats": 113
+    },
+    {
+        "pk": 64,
+        "theatre": 90,
+        "name": null,
+        "seats": 124
+    },
+    {
+        "pk": 65,
+        "theatre": 91,
+        "name": null,
+        "seats": 110
+    },
+    {
+        "pk": 66,
+        "theatre": 92,
+        "name": null,
+        "seats": 109
+    },
+    {
+        "pk": 67,
+        "theatre": 93,
+        "name": null,
+        "seats": 135
+    },
+    {
+        "pk": 68,
+        "theatre": 94,
+        "name": null,
+        "seats": 147
+    },
+    {
+        "pk": 69,
+        "theatre": 95,
+        "name": "武演新空间",
+        "seats": 107
+    },
+    {
+        "pk": 70,
+        "theatre": 96,
+        "name": null,
+        "seats": 169
+    },
+    {
+        "pk": 71,
+        "theatre": 97,
+        "name": null,
+        "seats": 128
+    },
+    {
+        "pk": 72,
+        "theatre": 98,
+        "name": null,
+        "seats": 116
+    },
+    {
+        "pk": 73,
+        "theatre": 99,
+        "name": null,
+        "seats": 192
+    },
+    {
+        "pk": 74,
+        "theatre": 100,
+        "name": null,
+        "seats": 107
+    },
+    {
+        "pk": 75,
+        "theatre": 101,
+        "name": null,
+        "seats": 110
+    },
+    {
+        "pk": 76,
+        "theatre": 102,
+        "name": null,
+        "seats": 106
+    },
+    {
+        "pk": 77,
+        "theatre": 103,
+        "name": null,
+        "seats": 150
+    },
+    {
+        "pk": 78,
+        "theatre": 104,
+        "name": null,
+        "seats": 0
+    },
+    {
+        "pk": 79,
+        "theatre": 34,
+        "name": "大道喜剧院",
+        "seats": 700
+    },
+    {
+        "pk": 80,
+        "theatre": 57,
+        "name": "大剧场",
+        "seats": 1122
+    },
+    {
+        "pk": 81,
+        "theatre": 105,
+        "name": null,
+        "seats": 625
+    },
+    {
+        "pk": 82,
+        "theatre": 2,
+        "name": "New Box 小剧场",
+        "seats": 220
+    },
+    {
+        "pk": 83,
+        "theatre": 106,
+        "name": null,
+        "seats": 0
+    },
+    {
+        "pk": 84,
+        "theatre": 2,
+        "name": "中剧场",
+        "seats": 575
+    },
+    {
+        "pk": 85,
+        "theatre": 107,
+        "name": "主剧场",
+        "seats": 1020
+    },
+    {
+        "pk": 86,
+        "theatre": 1,
+        "name": "户外舞台",
+        "seats": 0
+    },
+    {
+        "pk": 87,
+        "theatre": 108,
+        "name": null,
+        "seats": 450
+    },
+    {
+        "pk": 88,
+        "theatre": 109,
+        "name": null,
+        "seats": 1460
+    },
+    {
+        "pk": 89,
+        "theatre": 110,
+        "name": "歌剧厅",
+        "seats": 1442
+    },
+    {
+        "pk": 90,
+        "theatre": 111,
+        "name": null,
+        "seats": 1500
+    },
+    {
+        "pk": 91,
+        "theatre": 47,
+        "name": null,
+        "seats": 1060
+    },
+    {
+        "pk": 92,
+        "theatre": 112,
+        "name": null,
+        "seats": 1115
+    },
+    {
+        "pk": 93,
+        "theatre": 113,
+        "name": null,
+        "seats": 993
+    },
+    {
+        "pk": 94,
+        "theatre": 114,
+        "name": null,
+        "seats": 1155
+    },
+    {
+        "pk": 95,
+        "theatre": 115,
+        "name": null,
+        "seats": 139
+    },
+    {
+        "pk": 96,
+        "theatre": 116,
+        "name": null,
+        "seats": 154
+    },
+    {
+        "pk": 97,
+        "theatre": 21,
+        "name": "歌剧厅",
+        "seats": 1767
+    },
+    {
+        "pk": 98,
+        "theatre": 26,
+        "name": "歌剧厅",
+        "seats": 1600
+    },
+    {
+        "pk": 99,
+        "theatre": 54,
+        "name": "歌剧厅",
+        "seats": 1532
+    },
+    {
+        "pk": 100,
+        "theatre": 28,
+        "name": "歌剧厅",
+        "seats": 1600
+    },
+    {
+        "pk": 101,
+        "theatre": 31,
+        "name": "歌剧厅",
+        "seats": 1515
+    },
+    {
+        "pk": 102,
+        "theatre": 61,
+        "name": null,
+        "seats": 1300
+    },
+    {
+        "pk": 103,
+        "theatre": 38,
+        "name": null,
+        "seats": 1041
+    },
+    {
+        "pk": 104,
+        "theatre": 37,
+        "name": null,
+        "seats": 1408
+    },
+    {
+        "pk": 105,
+        "theatre": 117,
+        "name": null,
+        "seats": 1038
+    },
+    {
+        "pk": 106,
+        "theatre": 14,
+        "name": null,
+        "seats": 971
+    },
+    {
+        "pk": 107,
+        "theatre": 118,
+        "name": null,
+        "seats": 1000
+    },
+    {
+        "pk": 108,
+        "theatre": 119,
+        "name": null,
+        "seats": 426
+    },
+    {
+        "pk": 109,
+        "theatre": 120,
+        "name": null,
+        "seats": 600
+    },
+    {
+        "pk": 110,
+        "theatre": 121,
+        "name": null,
+        "seats": 1010
+    },
+    {
+        "pk": 111,
+        "theatre": 122,
+        "name": "小剧场",
+        "seats": 345
+    },
+    {
+        "pk": 112,
+        "theatre": 123,
+        "name": null,
+        "seats": 1520
+    },
+    {
+        "pk": 113,
+        "theatre": 50,
+        "name": "歌剧厅",
+        "seats": 1600
+    },
+    {
+        "pk": 114,
+        "theatre": 124,
+        "name": null,
+        "seats": 1500
+    },
+    {
+        "pk": 115,
+        "theatre": 62,
+        "name": null,
+        "seats": 1552
+    },
+    {
+        "pk": 116,
+        "theatre": 125,
+        "name": null,
+        "seats": 1221
+    },
+    {
+        "pk": 117,
+        "theatre": 126,
+        "name": null,
+        "seats": 1200
+    },
+    {
+        "pk": 118,
+        "theatre": 42,
+        "name": "大剧场",
+        "seats": 1628
+    },
+    {
+        "pk": 119,
+        "theatre": 51,
+        "name": null,
+        "seats": 1370
+    },
+    {
+        "pk": 120,
+        "theatre": 127,
+        "name": "大剧场",
+        "seats": 1519
+    },
+    {
+        "pk": 121,
+        "theatre": 128,
+        "name": null,
+        "seats": 1093
+    },
+    {
+        "pk": 122,
+        "theatre": 129,
+        "name": null,
+        "seats": 1200
+    },
+    {
+        "pk": 123,
+        "theatre": 58,
+        "name": null,
+        "seats": 1400
+    },
+    {
+        "pk": 124,
+        "theatre": 130,
+        "name": null,
+        "seats": 1500
+    },
+    {
+        "pk": 125,
+        "theatre": 131,
+        "name": null,
+        "seats": 1203
+    },
+    {
+        "pk": 126,
+        "theatre": 132,
+        "name": null,
+        "seats": 1149
+    },
+    {
+        "pk": 127,
+        "theatre": 133,
+        "name": null,
+        "seats": 1200
+    },
+    {
+        "pk": 128,
+        "theatre": 134,
+        "name": null,
+        "seats": 1400
+    },
+    {
+        "pk": 129,
+        "theatre": 135,
+        "name": null,
+        "seats": 200
+    },
+    {
+        "pk": 130,
+        "theatre": 59,
+        "name": null,
+        "seats": 1125
+    },
+    {
+        "pk": 131,
+        "theatre": 6,
+        "name": null,
+        "seats": 1200
+    },
+    {
+        "pk": 132,
+        "theatre": 136,
+        "name": null,
+        "seats": 300
+    },
+    {
+        "pk": 133,
+        "theatre": 137,
+        "name": "大剧场",
+        "seats": 1601
+    },
+    {
+        "pk": 134,
+        "theatre": 138,
+        "name": null,
+        "seats": 1200
+    },
+    {
+        "pk": 135,
+        "theatre": 139,
+        "name": "大剧场",
+        "seats": 1000
+    },
+    {
+        "pk": 136,
+        "theatre": 140,
+        "name": "大剧场",
+        "seats": 912
+    },
+    {
+        "pk": 137,
+        "theatre": 141,
+        "name": null,
+        "seats": 1062
+    },
+    {
+        "pk": 138,
+        "theatre": 142,
+        "name": null,
+        "seats": 1200
+    },
+    {
+        "pk": 139,
+        "theatre": 143,
+        "name": null,
+        "seats": 1349
+    },
+    {
+        "pk": 140,
+        "theatre": 144,
+        "name": "大剧场",
+        "seats": 1508
+    },
+    {
+        "pk": 141,
+        "theatre": 145,
+        "name": null,
+        "seats": 1352
+    },
+    {
+        "pk": 142,
+        "theatre": 146,
+        "name": null,
+        "seats": 1100
+    },
+    {
+        "pk": 143,
+        "theatre": 11,
+        "name": "大剧场",
+        "seats": 1500
+    },
+    {
+        "pk": 144,
+        "theatre": 147,
+        "name": "大剧场",
+        "seats": 1442
+    },
+    {
+        "pk": 145,
+        "theatre": 148,
+        "name": null,
+        "seats": 728
+    },
+    {
+        "pk": 146,
+        "theatre": 149,
+        "name": null,
+        "seats": 618
+    },
+    {
+        "pk": 147,
+        "theatre": 3,
+        "name": "小剧场",
+        "seats": 400
+    },
+    {
+        "pk": 148,
+        "theatre": 16,
+        "name": "小剧场",
+        "seats": 432
+    },
+    {
+        "pk": 149,
+        "theatre": 150,
+        "name": null,
+        "seats": 211
+    },
+    {
+        "pk": 150,
+        "theatre": 151,
+        "name": null,
+        "seats": 699
+    },
+    {
+        "pk": 151,
+        "theatre": 152,
+        "name": "歌剧厅",
+        "seats": 1600
+    },
+    {
+        "pk": 152,
+        "theatre": 153,
+        "name": "D6空间",
+        "seats": 255
+    },
+    {
+        "pk": 153,
+        "theatre": 154,
+        "name": null,
+        "seats": 1305
+    },
+    {
+        "pk": 154,
+        "theatre": 155,
+        "name": null,
+        "seats": 258
+    },
+    {
+        "pk": 155,
+        "theatre": 156,
+        "name": null,
+        "seats": 0
+    },
+    {
+        "pk": 156,
+        "theatre": 157,
+        "name": null,
+        "seats": 1143
+    },
+    {
+        "pk": 157,
+        "theatre": 57,
+        "name": "小剧场",
+        "seats": 294
+    },
+    {
+        "pk": 158,
+        "theatre": 158,
+        "name": null,
+        "seats": 1008
+    },
+    {
+        "pk": 159,
+        "theatre": 159,
+        "name": null,
+        "seats": 268
+    },
+    {
+        "pk": 160,
+        "theatre": 44,
+        "name": null,
+        "seats": 1600
+    },
+    {
+        "pk": 161,
+        "theatre": 160,
+        "name": null,
+        "seats": 600
+    },
+    {
+        "pk": 162,
+        "theatre": 161,
+        "name": null,
+        "seats": 422
+    },
+    {
+        "pk": 163,
+        "theatre": 162,
+        "name": null,
+        "seats": 300
+    },
+    {
+        "pk": 164,
+        "theatre": 95,
+        "name": null,
+        "seats": 1456
+    },
+    {
+        "pk": 165,
+        "theatre": 46,
+        "name": "歌剧厅",
+        "seats": 1164
+    },
+    {
+        "pk": 166,
+        "theatre": 163,
+        "name": null,
+        "seats": 147
+    },
+    {
+        "pk": 167,
+        "theatre": 66,
+        "name": null,
+        "seats": 1153
+    },
+    {
+        "pk": 168,
+        "theatre": 53,
+        "name": null,
+        "seats": 1511
+    },
+    {
+        "pk": 169,
+        "theatre": 7,
+        "name": null,
+        "seats": 1038
+    },
+    {
+        "pk": 170,
+        "theatre": 49,
+        "name": null,
+        "seats": 1517
+    },
+    {
+        "pk": 171,
+        "theatre": 164,
+        "name": null,
+        "seats": 144
+    },
+    {
+        "pk": 172,
+        "theatre": 165,
+        "name": null,
+        "seats": 200
+    },
+    {
+        "pk": 173,
+        "theatre": 166,
+        "name": null,
+        "seats": 220
+    },
+    {
+        "pk": 174,
+        "theatre": 167,
+        "name": null,
+        "seats": 728
+    },
+    {
+        "pk": 175,
+        "theatre": 168,
+        "name": null,
+        "seats": 1155
+    },
+    {
+        "pk": 176,
+        "theatre": 12,
+        "name": "多功能厅",
+        "seats": 598
+    },
+    {
+        "pk": 177,
+        "theatre": 64,
+        "name": null,
+        "seats": 1632
+    },
+    {
+        "pk": 178,
+        "theatre": 169,
+        "name": null,
+        "seats": 1073
+    },
+    {
+        "pk": 179,
+        "theatre": 170,
+        "name": null,
+        "seats": 777
+    },
+    {
+        "pk": 180,
+        "theatre": 171,
+        "name": null,
+        "seats": 823
+    },
+    {
+        "pk": 181,
+        "theatre": 172,
+        "name": null,
+        "seats": 700
+    },
+    {
+        "pk": 182,
+        "theatre": 173,
+        "name": null,
+        "seats": 146
+    },
+    {
+        "pk": 183,
+        "theatre": 174,
+        "name": null,
+        "seats": 0
+    },
+    {
+        "pk": 184,
+        "theatre": 175,
+        "name": "戏剧厅",
+        "seats": 1014
+    },
+    {
+        "pk": 185,
+        "theatre": 176,
+        "name": null,
+        "seats": 126
+    },
+    {
+        "pk": 186,
+        "theatre": 177,
+        "name": null,
+        "seats": 85
+    },
+    {
+        "pk": 187,
+        "theatre": 178,
+        "name": null,
+        "seats": 819
+    },
+    {
+        "pk": 188,
+        "theatre": 179,
+        "name": "大剧场",
+        "seats": 1055
+    },
+    {
+        "pk": 189,
+        "theatre": 180,
+        "name": null,
+        "seats": 158
+    },
+    {
+        "pk": 190,
+        "theatre": 181,
+        "name": null,
+        "seats": 1338
+    },
+    {
+        "pk": 191,
+        "theatre": 182,
+        "name": null,
+        "seats": 600
+    },
+    {
+        "pk": 192,
+        "theatre": 183,
+        "name": "大剧场",
+        "seats": 1366
+    },
+    {
+        "pk": 193,
+        "theatre": 184,
+        "name": "大剧场",
+        "seats": 778
+    },
+    {
+        "pk": 194,
+        "theatre": 185,
+        "name": null,
+        "seats": 751
+    },
+    {
+        "pk": 195,
+        "theatre": 186,
+        "name": null,
+        "seats": 540
+    },
+    {
+        "pk": 196,
+        "theatre": 36,
+        "name": "中剧场",
+        "seats": 938
+    },
+    {
+        "pk": 197,
+        "theatre": 187,
+        "name": "大剧场",
+        "seats": 1001
+    },
+    {
+        "pk": 198,
+        "theatre": 188,
+        "name": null,
+        "seats": 100
+    },
+    {
+        "pk": 199,
+        "theatre": 189,
+        "name": null,
+        "seats": 120
+    },
+    {
+        "pk": 200,
+        "theatre": 190,
+        "name": null,
+        "seats": 125
+    },
+    {
+        "pk": 201,
+        "theatre": 191,
+        "name": null,
+        "seats": 146
+    },
+    {
+        "pk": 202,
+        "theatre": 192,
+        "name": null,
+        "seats": 673
+    },
+    {
+        "pk": 203,
+        "theatre": 193,
+        "name": null,
+        "seats": 790
+    },
+    {
+        "pk": 204,
+        "theatre": 194,
+        "name": null,
+        "seats": 586
+    },
+    {
+        "pk": 205,
+        "theatre": 184,
+        "name": "380匣子",
+        "seats": 261
+    },
+    {
+        "pk": 206,
+        "theatre": 195,
+        "name": null,
+        "seats": 1200
+    },
+    {
+        "pk": 207,
+        "theatre": 196,
+        "name": null,
+        "seats": 1800
+    },
+    {
+        "pk": 208,
+        "theatre": 197,
+        "name": null,
+        "seats": 54
+    },
+    {
+        "pk": 209,
+        "theatre": 198,
+        "name": "歌剧厅",
+        "seats": 1800
+    },
+    {
+        "pk": 210,
+        "theatre": 199,
+        "name": null,
+        "seats": 1031
+    },
+    {
+        "pk": 211,
+        "theatre": 200,
+        "name": null,
+        "seats": 112
+    },
+    {
+        "pk": 212,
+        "theatre": 201,
+        "name": null,
+        "seats": 818
+    },
+    {
+        "pk": 213,
+        "theatre": 202,
+        "name": "大剧场",
+        "seats": 1199
+    },
+    {
+        "pk": 214,
+        "theatre": 203,
+        "name": "歌剧厅",
+        "seats": 1600
+    },
+    {
+        "pk": 215,
+        "theatre": 204,
+        "name": null,
+        "seats": 0
+    },
+    {
+        "pk": 216,
+        "theatre": 175,
+        "name": "歌剧厅",
+        "seats": 2037
+    },
+    {
+        "pk": 217,
+        "theatre": 205,
+        "name": "歌剧厅",
+        "seats": 1299
+    },
+    {
+        "pk": 218,
+        "theatre": 206,
+        "name": null,
+        "seats": 140
+    },
+    {
+        "pk": 219,
+        "theatre": 207,
+        "name": null,
+        "seats": 184
+    },
+    {
+        "pk": 220,
+        "theatre": 198,
+        "name": "戏剧厅",
+        "seats": 955
+    },
+    {
+        "pk": 221,
+        "theatre": 208,
+        "name": null,
+        "seats": 492
+    },
+    {
+        "pk": 222,
+        "theatre": 209,
+        "name": null,
+        "seats": 1180
+    },
+    {
+        "pk": 223,
+        "theatre": 210,
+        "name": null,
+        "seats": 0
+    },
+    {
+        "pk": 224,
+        "theatre": 211,
+        "name": null,
+        "seats": 1169
+    },
+    {
+        "pk": 225,
+        "theatre": 212,
+        "name": null,
+        "seats": 1120
+    },
+    {
+        "pk": 226,
+        "theatre": 213,
+        "name": "大剧院",
+        "seats": 1325
+    },
+    {
+        "pk": 227,
+        "theatre": 214,
+        "name": null,
+        "seats": 1100
+    },
+    {
+        "pk": 228,
+        "theatre": 215,
+        "name": null,
+        "seats": 562
+    },
+    {
+        "pk": 229,
+        "theatre": 216,
+        "name": null,
+        "seats": 830
+    },
+    {
+        "pk": 230,
+        "theatre": 217,
+        "name": null,
+        "seats": 1631
+    },
+    {
+        "pk": 231,
+        "theatre": 218,
+        "name": "竹丝岗小剧场",
+        "seats": 167
+    },
+    {
+        "pk": 232,
+        "theatre": 219,
+        "name": null,
+        "seats": 585
+    },
+    {
+        "pk": 233,
+        "theatre": 220,
+        "name": null,
+        "seats": 350
+    },
+    {
+        "pk": 234,
+        "theatre": 221,
+        "name": null,
+        "seats": 1200
+    },
+    {
+        "pk": 235,
+        "theatre": 222,
+        "name": null,
+        "seats": 642
+    },
+    {
+        "pk": 236,
+        "theatre": 223,
+        "name": "大剧场",
+        "seats": 1282
+    },
+    {
+        "pk": 237,
+        "theatre": 224,
+        "name": null,
+        "seats": 1182
+    },
+    {
+        "pk": 238,
+        "theatre": 24,
+        "name": "实验剧场",
+        "seats": 350
+    },
+    {
+        "pk": 239,
+        "theatre": 225,
+        "name": null,
+        "seats": 872
+    },
+    {
+        "pk": 240,
+        "theatre": 226,
+        "name": null,
+        "seats": 405
+    },
+    {
+        "pk": 241,
+        "theatre": 227,
+        "name": null,
+        "seats": 202
+    },
+    {
+        "pk": 242,
+        "theatre": 228,
+        "name": null,
+        "seats": 1164
+    },
+    {
+        "pk": 243,
+        "theatre": 229,
+        "name": null,
+        "seats": 1200
+    },
+    {
+        "pk": 244,
+        "theatre": 230,
+        "name": null,
+        "seats": 169
+    },
+    {
+        "pk": 245,
+        "theatre": 231,
+        "name": null,
+        "seats": 3636
+    },
+    {
+        "pk": 246,
+        "theatre": 232,
+        "name": null,
+        "seats": 1500
+    },
+    {
+        "pk": 247,
+        "theatre": 233,
+        "name": "歌剧院",
+        "seats": 1359
+    },
+    {
+        "pk": 248,
+        "theatre": 234,
+        "name": "发布厅",
+        "seats": 220
+    },
+    {
+        "pk": 249,
+        "theatre": 235,
+        "name": null,
+        "seats": 1400
+    },
+    {
+        "pk": 250,
+        "theatre": 236,
+        "name": "大剧场",
+        "seats": 1408
+    },
+    {
+        "pk": 251,
+        "theatre": 237,
+        "name": null,
+        "seats": 1037
+    },
+    {
+        "pk": 252,
+        "theatre": 238,
+        "name": null,
+        "seats": 1048
+    },
+    {
+        "pk": 253,
+        "theatre": 239,
+        "name": null,
+        "seats": 1263
+    },
+    {
+        "pk": 254,
+        "theatre": 240,
+        "name": "大剧场",
+        "seats": 1000
+    },
+    {
+        "pk": 255,
+        "theatre": 241,
+        "name": "综艺大厅",
+        "seats": 1256
+    },
+    {
+        "pk": 256,
+        "theatre": 67,
+        "name": "多功能厅",
+        "seats": 200
+    },
+    {
+        "pk": 257,
+        "theatre": 242,
+        "name": null,
+        "seats": 129
+    },
+    {
+        "pk": 258,
+        "theatre": 243,
+        "name": null,
+        "seats": 835
+    },
+    {
+        "pk": 259,
+        "theatre": 153,
+        "name": "艺术剧院",
+        "seats": 530
+    },
+    {
+        "pk": 260,
+        "theatre": 244,
+        "name": null,
+        "seats": 0
+    },
+    {
+        "pk": 261,
+        "theatre": 245,
+        "name": "切CHE·行动剧场",
+        "seats": 514
+    },
+    {
+        "pk": 262,
+        "theatre": 246,
+        "name": null,
+        "seats": 1592
+    },
+    {
+        "pk": 263,
+        "theatre": 247,
+        "name": null,
+        "seats": 500
+    },
+    {
+        "pk": 264,
+        "theatre": 248,
+        "name": null,
+        "seats": 550
+    },
+    {
+        "pk": 265,
+        "theatre": 249,
+        "name": "大剧场",
+        "seats": 980
+    },
+    {
+        "pk": 266,
+        "theatre": 250,
+        "name": null,
+        "seats": 1200
+    },
+    {
+        "pk": 267,
+        "theatre": 251,
+        "name": null,
+        "seats": 153
+    },
+    {
+        "pk": 268,
+        "theatre": 252,
+        "name": null,
+        "seats": 1177
+    },
+    {
+        "pk": 269,
+        "theatre": 253,
+        "name": null,
+        "seats": 1259
+    },
+    {
+        "pk": 270,
+        "theatre": 254,
+        "name": null,
+        "seats": 1320
+    },
+    {
+        "pk": 271,
+        "theatre": 255,
+        "name": null,
+        "seats": 1523
+    },
+    {
+        "pk": 272,
+        "theatre": 256,
+        "name": null,
+        "seats": 288
+    },
+    {
+        "pk": 273,
+        "theatre": 257,
+        "name": null,
+        "seats": 1000
+    },
+    {
+        "pk": 274,
+        "theatre": 258,
+        "name": "大剧场",
+        "seats": 1400
+    },
+    {
+        "pk": 275,
+        "theatre": 259,
+        "name": "大剧院",
+        "seats": 2800
+    },
+    {
+        "pk": 276,
+        "theatre": 260,
+        "name": null,
+        "seats": 111
+    },
+    {
+        "pk": 277,
+        "theatre": 261,
+        "name": null,
+        "seats": 1574
+    },
+    {
+        "pk": 278,
+        "theatre": 262,
+        "name": null,
+        "seats": 1550
+    },
+    {
+        "pk": 279,
+        "theatre": 263,
+        "name": null,
+        "seats": 1169
+    },
+    {
+        "pk": 280,
+        "theatre": 264,
+        "name": null,
+        "seats": 118
+    },
+    {
+        "pk": 281,
+        "theatre": 265,
+        "name": "大剧场",
+        "seats": 1406
+    },
+    {
+        "pk": 282,
+        "theatre": 266,
+        "name": null,
+        "seats": 191
+    },
+    {
+        "pk": 283,
+        "theatre": 267,
+        "name": null,
+        "seats": 1074
+    },
+    {
+        "pk": 284,
+        "theatre": 268,
+        "name": "大剧场",
+        "seats": 855
+    },
+    {
+        "pk": 285,
+        "theatre": 269,
+        "name": null,
+        "seats": 925
+    },
+    {
+        "pk": 286,
+        "theatre": 270,
+        "name": null,
+        "seats": 718
+    },
+    {
+        "pk": 287,
+        "theatre": 271,
+        "name": null,
+        "seats": 292
+    },
+    {
+        "pk": 288,
+        "theatre": 272,
+        "name": null,
+        "seats": 114
+    },
+    {
+        "pk": 289,
+        "theatre": 153,
+        "name": "戏剧沙龙",
+        "seats": 288
+    },
+    {
+        "pk": 290,
+        "theatre": 273,
+        "name": null,
+        "seats": 1600
+    },
+    {
+        "pk": 291,
+        "theatre": 274,
+        "name": null,
+        "seats": 1300
+    },
+    {
+        "pk": 292,
+        "theatre": 275,
+        "name": null,
+        "seats": 1000
+    },
+    {
+        "pk": 293,
+        "theatre": 276,
+        "name": null,
+        "seats": 0
+    },
+    {
+        "pk": 294,
+        "theatre": 277,
+        "name": null,
+        "seats": 800
+    },
+    {
+        "pk": 295,
+        "theatre": 278,
+        "name": null,
+        "seats": 703
+    },
+    {
+        "pk": 296,
+        "theatre": 279,
+        "name": null,
+        "seats": 362
+    },
+    {
+        "pk": 297,
+        "theatre": 280,
+        "name": null,
+        "seats": 119
+    },
+    {
+        "pk": 298,
+        "theatre": 281,
+        "name": null,
+        "seats": 1208
+    },
+    {
+        "pk": 299,
+        "theatre": 282,
+        "name": "520空间",
+        "seats": 100
+    },
+    {
+        "pk": 300,
+        "theatre": 283,
+        "name": null,
+        "seats": 119
+    },
+    {
+        "pk": 301,
+        "theatre": 284,
+        "name": "歌舞剧场",
+        "seats": 1700
+    },
+    {
+        "pk": 302,
+        "theatre": 285,
+        "name": null,
+        "seats": 996
+    },
+    {
+        "pk": 303,
+        "theatre": 286,
+        "name": null,
+        "seats": 156
+    },
+    {
+        "pk": 304,
+        "theatre": 175,
+        "name": "综艺厅",
+        "seats": 2540
+    },
+    {
+        "pk": 305,
+        "theatre": 287,
+        "name": null,
+        "seats": 100
+    },
+    {
+        "pk": 306,
+        "theatre": 288,
+        "name": null,
+        "seats": 1261
+    },
+    {
+        "pk": 307,
+        "theatre": 289,
+        "name": null,
+        "seats": 927
+    },
+    {
+        "pk": 308,
+        "theatre": 290,
+        "name": null,
+        "seats": 1600
+    },
+    {
+        "pk": 309,
+        "theatre": 291,
+        "name": null,
+        "seats": 1200
+    },
+    {
+        "pk": 310,
+        "theatre": 292,
+        "name": null,
+        "seats": 215
+    },
+    {
+        "pk": 311,
+        "theatre": 294,
+        "name": null,
+        "seats": 115
+    },
+    {
+        "pk": 312,
+        "theatre": 293,
+        "name": "大剧场",
+        "seats": 1408
+    },
+    {
+        "pk": 313,
+        "theatre": 295,
+        "name": null,
+        "seats": 0
+    },
+    {
+        "pk": 314,
+        "theatre": 296,
+        "name": null,
+        "seats": 1802
+    },
+    {
+        "pk": 315,
+        "theatre": 297,
+        "name": "大剧场",
+        "seats": 1500
+    },
+    {
+        "pk": 316,
+        "theatre": 298,
+        "name": null,
+        "seats": 1215
+    },
+    {
+        "pk": 317,
+        "theatre": 299,
+        "name": null,
+        "seats": 1060
+    },
+    {
+        "pk": 318,
+        "theatre": 54,
+        "name": "戏剧厅",
+        "seats": 599
+    },
+    {
+        "pk": 319,
+        "theatre": 300,
+        "name": null,
+        "seats": 111
+    },
+    {
+        "pk": 320,
+        "theatre": 301,
+        "name": null,
+        "seats": 965
+    },
+    {
+        "pk": 321,
+        "theatre": 302,
+        "name": null,
+        "seats": 146
+    },
+    {
+        "pk": 322,
+        "theatre": 303,
+        "name": null,
+        "seats": 0
+    },
+    {
+        "pk": 323,
+        "theatre": 304,
+        "name": "大剧场",
+        "seats": 1200
+    },
+    {
+        "pk": 324,
+        "theatre": 305,
+        "name": null,
+        "seats": 151
+    },
+    {
+        "pk": 325,
+        "theatre": 306,
+        "name": null,
+        "seats": 1186
+    },
+    {
+        "pk": 326,
+        "theatre": 307,
+        "name": null,
+        "seats": 395
+    },
+    {
+        "pk": 327,
+        "theatre": 308,
+        "name": null,
+        "seats": 1206
+    },
+    {
+        "pk": 328,
+        "theatre": 309,
+        "name": null,
+        "seats": 1194
+    },
+    {
+        "pk": 329,
+        "theatre": 23,
+        "name": null,
+        "seats": 1161
+    },
+    {
+        "pk": 330,
+        "theatre": 310,
+        "name": null,
+        "seats": 399
+    },
+    {
+        "pk": 331,
+        "theatre": 311,
+        "name": null,
+        "seats": 197
+    },
+    {
+        "pk": 332,
+        "theatre": 312,
+        "name": null,
+        "seats": 1224
+    },
+    {
+        "pk": 333,
+        "theatre": 313,
+        "name": null,
+        "seats": 1715
+    },
+    {
+        "pk": 334,
+        "theatre": 314,
+        "name": null,
+        "seats": 178
+    },
+    {
+        "pk": 335,
+        "theatre": 315,
+        "name": null,
+        "seats": 205
+    },
+    {
+        "pk": 336,
+        "theatre": 316,
+        "name": "主会场",
+        "seats": 1190
+    },
+    {
+        "pk": 337,
+        "theatre": 317,
+        "name": null,
+        "seats": 197
+    },
+    {
+        "pk": 338,
+        "theatre": 318,
+        "name": null,
+        "seats": 1216
+    },
+    {
+        "pk": 339,
+        "theatre": 29,
+        "name": "多功能剧场",
+        "seats": 1400
+    },
+    {
+        "pk": 340,
+        "theatre": 319,
+        "name": null,
+        "seats": 117
+    },
+    {
+        "pk": 341,
+        "theatre": 320,
+        "name": null,
+        "seats": 100
+    },
+    {
+        "pk": 342,
+        "theatre": 321,
+        "name": null,
+        "seats": 177
+    },
+    {
+        "pk": 343,
+        "theatre": 322,
+        "name": "大剧场",
+        "seats": 800
+    },
+    {
+        "pk": 344,
+        "theatre": 323,
+        "name": null,
+        "seats": 164
+    },
+    {
+        "pk": 345,
+        "theatre": 135,
+        "name": "图书厅",
+        "seats": 161
+    },
+    {
+        "pk": 346,
+        "theatre": 324,
+        "name": null,
+        "seats": 86
+    },
+    {
+        "pk": 347,
+        "theatre": 325,
+        "name": null,
+        "seats": 0
+    },
+    {
+        "pk": 348,
+        "theatre": 326,
+        "name": null,
+        "seats": 923
+    },
+    {
+        "pk": 349,
+        "theatre": 327,
+        "name": null,
+        "seats": 940
+    },
+    {
+        "pk": 350,
+        "theatre": 328,
+        "name": null,
+        "seats": 615
+    },
+    {
+        "pk": 351,
+        "theatre": 329,
+        "name": null,
+        "seats": 454
+    },
+    {
+        "pk": 352,
+        "theatre": 330,
+        "name": "戏剧场",
+        "seats": 1000
+    },
+    {
+        "pk": 353,
+        "theatre": 331,
+        "name": null,
+        "seats": 1462
+    },
+    {
+        "pk": 354,
+        "theatre": 332,
+        "name": null,
+        "seats": 2763
+    },
+    {
+        "pk": 355,
+        "theatre": 333,
+        "name": null,
+        "seats": 262
+    },
+    {
+        "pk": 356,
+        "theatre": 334,
+        "name": null,
+        "seats": 136
+    },
+    {
+        "pk": 357,
+        "theatre": 335,
+        "name": null,
+        "seats": 100
+    },
+    {
+        "pk": 358,
+        "theatre": 336,
+        "name": null,
+        "seats": 1282
+    },
+    {
+        "pk": 359,
+        "theatre": 337,
+        "name": null,
+        "seats": 736
+    },
+    {
+        "pk": 360,
+        "theatre": 338,
+        "name": null,
+        "seats": 145
+    },
+    {
+        "pk": 361,
+        "theatre": 339,
+        "name": null,
+        "seats": 1230
+    },
+    {
+        "pk": 362,
+        "theatre": 340,
+        "name": "大剧场",
+        "seats": 1055
+    },
+    {
+        "pk": 363,
+        "theatre": 341,
+        "name": null,
+        "seats": 105
+    },
+    {
+        "pk": 364,
+        "theatre": 342,
+        "name": null,
+        "seats": 136
+    },
+    {
+        "pk": 365,
+        "theatre": 343,
+        "name": null,
+        "seats": 1202
+    },
+    {
+        "pk": 366,
+        "theatre": 344,
+        "name": null,
+        "seats": 1600
+    },
+    {
+        "pk": 367,
+        "theatre": 345,
+        "name": null,
+        "seats": 126
+    },
+    {
+        "pk": 368,
+        "theatre": 346,
+        "name": null,
+        "seats": 1000
+    },
+    {
+        "pk": 369,
+        "theatre": 347,
+        "name": null,
+        "seats": 108
+    },
+    {
+        "pk": 370,
+        "theatre": 348,
+        "name": null,
+        "seats": 1200
+    },
+    {
+        "pk": 371,
+        "theatre": 349,
+        "name": "大剧场",
+        "seats": 725
+    },
+    {
+        "pk": 372,
+        "theatre": 350,
+        "name": null,
+        "seats": 1010
+    },
+    {
+        "pk": 373,
+        "theatre": 351,
+        "name": null,
+        "seats": 1214
+    },
+    {
+        "pk": 374,
+        "theatre": 352,
+        "name": null,
+        "seats": 661
+    },
+    {
+        "pk": 375,
+        "theatre": 353,
+        "name": null,
+        "seats": 131
+    },
+    {
+        "pk": 376,
+        "theatre": 354,
+        "name": null,
+        "seats": 400
+    },
+    {
+        "pk": 377,
+        "theatre": 355,
+        "name": null,
+        "seats": 105
+    },
+    {
+        "pk": 378,
+        "theatre": 356,
+        "name": null,
+        "seats": 884
+    },
+    {
+        "pk": 379,
+        "theatre": 357,
+        "name": null,
+        "seats": 800
+    },
+    {
+        "pk": 380,
+        "theatre": 358,
+        "name": null,
+        "seats": 1161
+    },
+    {
+        "pk": 381,
+        "theatre": 359,
+        "name": null,
+        "seats": 0
+    },
+    {
+        "pk": 382,
+        "theatre": 360,
+        "name": null,
+        "seats": 333
+    },
+    {
+        "pk": 383,
+        "theatre": 361,
+        "name": null,
+        "seats": 959
+    },
+    {
+        "pk": 384,
+        "theatre": 362,
+        "name": null,
+        "seats": 1102
+    },
+    {
+        "pk": 385,
+        "theatre": 363,
+        "name": null,
+        "seats": 150
+    },
+    {
+        "pk": 386,
+        "theatre": 364,
+        "name": null,
+        "seats": 467
+    },
+    {
+        "pk": 387,
+        "theatre": 365,
+        "name": null,
+        "seats": 1119
+    },
+    {
+        "pk": 388,
+        "theatre": 366,
+        "name": null,
+        "seats": 888
+    },
+    {
+        "pk": 389,
+        "theatre": 330,
+        "name": "歌剧院",
+        "seats": 1760
+    },
+    {
+        "pk": 390,
+        "theatre": 367,
+        "name": null,
+        "seats": 242
+    },
+    {
+        "pk": 391,
+        "theatre": 368,
+        "name": null,
+        "seats": 1242
+    },
+    {
+        "pk": 392,
+        "theatre": 369,
+        "name": null,
+        "seats": 200
+    },
+    {
+        "pk": 393,
+        "theatre": 370,
+        "name": null,
+        "seats": 796
+    },
+    {
+        "pk": 394,
+        "theatre": 371,
+        "name": null,
+        "seats": 1119
+    },
+    {
+        "pk": 395,
+        "theatre": 372,
+        "name": null,
+        "seats": 1300
+    },
+    {
+        "pk": 396,
+        "theatre": 373,
+        "name": null,
+        "seats": 300
+    },
+    {
+        "pk": 397,
+        "theatre": 374,
+        "name": "B厅",
+        "seats": 90
+    },
+    {
+        "pk": 398,
+        "theatre": 375,
+        "name": null,
+        "seats": 1006
+    },
+    {
+        "pk": 399,
+        "theatre": 376,
+        "name": "歌剧厅",
+        "seats": 1456
+    },
+    {
+        "pk": 400,
+        "theatre": 377,
+        "name": null,
+        "seats": 1368
+    },
+    {
+        "pk": 401,
+        "theatre": 378,
+        "name": "先锋厅",
+        "seats": 726
+    },
+    {
+        "pk": 402,
+        "theatre": 304,
+        "name": "小剧场",
+        "seats": 500
+    },
+    {
+        "pk": 403,
+        "theatre": 379,
+        "name": null,
+        "seats": 650
+    },
+    {
+        "pk": 404,
+        "theatre": 380,
+        "name": null,
+        "seats": 1000
+    },
+    {
+        "pk": 405,
+        "theatre": 381,
+        "name": "大剧场",
+        "seats": 928
+    },
+    {
+        "pk": 406,
+        "theatre": 382,
+        "name": null,
+        "seats": 3000
+    },
+    {
+        "pk": 407,
+        "theatre": 383,
+        "name": null,
+        "seats": 148
+    },
+    {
+        "pk": 408,
+        "theatre": 384,
+        "name": null,
+        "seats": 320
+    },
+    {
+        "pk": 409,
+        "theatre": 385,
+        "name": "大剧场",
+        "seats": 2500
+    },
+    {
+        "pk": 410,
+        "theatre": 386,
+        "name": null,
+        "seats": 1006
+    },
+    {
+        "pk": 411,
+        "theatre": 387,
+        "name": null,
+        "seats": 622
+    },
+    {
+        "pk": 412,
+        "theatre": 378,
+        "name": "新空间",
+        "seats": 144
+    },
+    {
+        "pk": 413,
+        "theatre": 388,
+        "name": "大剧场",
+        "seats": 1312
+    },
+    {
+        "pk": 414,
+        "theatre": 389,
+        "name": null,
+        "seats": 172
+    },
+    {
+        "pk": 415,
+        "theatre": 390,
+        "name": null,
+        "seats": 119
+    },
+    {
+        "pk": 416,
+        "theatre": 391,
+        "name": "音乐厅",
+        "seats": 1560
+    },
+    {
+        "pk": 417,
+        "theatre": 392,
+        "name": null,
+        "seats": 1033
+    },
+    {
+        "pk": 418,
+        "theatre": 393,
+        "name": "歌剧厅",
+        "seats": 1396
+    },
+    {
+        "pk": 419,
+        "theatre": 394,
+        "name": null,
+        "seats": 0
+    },
+    {
+        "pk": 420,
+        "theatre": 395,
+        "name": null,
+        "seats": 125
+    },
+    {
+        "pk": 421,
+        "theatre": 396,
+        "name": "大剧场",
+        "seats": 1495
+    },
+    {
+        "pk": 422,
+        "theatre": 397,
+        "name": null,
+        "seats": 1673
+    },
+    {
+        "pk": 423,
+        "theatre": 398,
+        "name": null,
+        "seats": 100
+    },
+    {
+        "pk": 424,
+        "theatre": 399,
+        "name": null,
+        "seats": 118
+    }
+]
